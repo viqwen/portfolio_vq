@@ -1,10 +1,10 @@
 ---
-title: Parcours & CV
+title: Parcours
 contactCta: true
 ---
 
 <header class="page-heading">
-  <h1>Parcours & CV</h1>
+  <h1>Parcours</h1>
   <p class="page-intro">
     Un socle mathématique, des projets logiciels concrets et une ouverture internationale.
   </p>
@@ -64,6 +64,7 @@ contactCta: true
     </div>
   </li>
 </ol>
+{%- if site.showCv %}
 <section class="page-section split-section" aria-labelledby="cv-title">
   <h2 id="cv-title">CV</h2>
   <div>
@@ -76,9 +77,6 @@ contactCta: true
         CV en anglais (PDF)
       </a>
     </div>
-    <p class="note">
-      Ces CV sont les versions actuellement fournies. Leurs dates de stage et de fin de formation
-      restent à actualiser pour correspondre au site.
-    </p>
   </div>
 </section>
+{%- endif %}

@@ -30,7 +30,7 @@ Lancer `npm run check` avant chaque commit. Le même contrôle s’exécute sur 
 ```text
 src/
   _data/
-    site.js              Nom, liens LinkedIn/GitHub, portrait facultatif
+    site.js              Nom, liens LinkedIn/GitHub, portrait et CV facultatifs
     i18n.js              Libellés d’interface FR/EN (menu, pied de page, boutons…)
     projects.js          Les quatre projets principaux, en FR et EN
     eleventyComputed.js  Chemins relatifs, page courante, projet affiché
@@ -45,7 +45,7 @@ assets/
   js/main.js             Menu mobile, filtres des projets, mémorisation de la langue
   js/entry.js            Choix de la langue sur la page d’entrée
   fonts/                 Fraunces et Hanken Grotesk (licence SIL OFL)
-  cv/, images/, projects/
+  images/, projects/
 ```
 
 Les adresses publiées restent `fr/about.html`, `fr/projects/nuit-info.html`, etc. Tous les liens
@@ -103,17 +103,19 @@ cours de rédaction » dans `src/_data/projects.js`.
 La page Présentation affiche alors la photo à côté du texte. Sans portrait, la page n’affiche aucun
 emplacement vide.
 
-### Remplacer les CV
+### Ajouter les CV
 
-Remplacer les PDF en conservant leurs noms :
+Les CV sont retirés du site en attendant leur mise à jour.
 
-- `assets/cv/cv-vincent-quintin-en.pdf`
-- `assets/cv/cv-vincent-quintin-fr.pdf`
+1. Réexporter les CV sans numéro de téléphone ni adresse e-mail, avec des dates de stage et de fin
+   de BUT identiques à celles du site.
+2. Déposer les PDF sous `assets/cv/cv-vincent-quintin-fr.pdf` et
+   `assets/cv/cv-vincent-quintin-en.pdf`.
+3. Dans `src/_data/site.js`, renseigner `showCv: true`.
 
-Les versions publiques ont été expurgées de l’adresse e-mail ; conserver cette précaution. Les CV
-fournis indiquent encore un stage en 2026 et une fin de BUT en 2028 alors que le site indique 2027.
-Après correction des PDF, retirer la note d’actualisation dans les deux pages `journey.html`. Le
-téléphone n’apparaît sur aucune page, mais figure encore dans les PDF.
+Les liens de téléchargement (accueil, contact, pied de page) et la section CV de la page Parcours
+réapparaissent alors. Un PDF publié reste dans l’historique Git même après son remplacement :
+vérifier son contenu avant de le commiter.
 
 ## Design
 
@@ -141,16 +143,17 @@ Le dossier `_site/` est généré : il n’est pas versionné.
 ## Vérifications avant le rendu
 
 - `npm run check` sans erreur.
-- Tester les deux langues, chaque page projet, les liens LinkedIn/GitHub et les deux PDF.
+- Tester les deux langues, chaque page projet, les liens LinkedIn/GitHub et, s’ils sont
+  publiés, les deux PDF.
 - Parcourir au clavier avec Tab, Entrée et Échap ; tester le lien d’évitement.
 - Tester sur mobile à partir de 320 px et sur ordinateur.
-- Confirmer les dates, corriger les CV et compléter les traces commentées ainsi que les
+- Confirmer les dates, ajouter les CV à jour et compléter les traces commentées ainsi que les
   contributions individuelles.
 
 ## Contact public
 
 Le site utilise LinkedIn comme canal de contact. Aucune adresse e-mail ni lien de messagerie n’est
-inclus dans les pages, les scripts ou les CV publics.
+inclus dans les pages ou les scripts ; les CV publiés doivent respecter la même règle.
 
 ## Documents privés
 

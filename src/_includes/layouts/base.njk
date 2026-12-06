@@ -50,7 +50,9 @@
       <ul class="footer-list" aria-label="{{ t.footer.linksLabel }}">
         <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
         <li><a href="{{ site.github }}">GitHub</a></li>
+        {%- if site.showCv %}
         <li><a href="{{ root }}assets/cv/{{ t.cv.file }}" download>{{ t.cv.label }}</a></li>
+        {%- endif %}
       </ul>
       <p class="footer-meta">© 2026 {{ site.author }}</p>
     </footer>

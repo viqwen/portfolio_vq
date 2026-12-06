@@ -8,7 +8,7 @@ export default {
     nav: [
       { section: "index", label: "Accueil" },
       { section: "about", label: "Présentation" },
-      { section: "journey", label: "Parcours & CV" },
+      { section: "journey", label: "Parcours" },
       { section: "projects", label: "Réalisations" },
       { section: "contact", label: "Contact" },
     ],
@@ -19,7 +19,7 @@ export default {
       summary: "Étudiant en BUT Informatique à l’IUT Montpellier-Sète.",
       internship: "En recherche d’un stage de 8 à 10 semaines dès mi-juin 2027.",
       navLabel: "Plan du site",
-      linksLabel: "Liens externes et CV",
+      linksLabel: "Liens utiles",
     },
     contactCta: {
       title: "Me contacter",
@@ -42,7 +42,7 @@ export default {
     nav: [
       { section: "index", label: "Home" },
       { section: "about", label: "About" },
-      { section: "journey", label: "Journey & CV" },
+      { section: "journey", label: "Journey" },
       { section: "projects", label: "Projects" },
       { section: "contact", label: "Contact" },
     ],
@@ -53,7 +53,7 @@ export default {
       summary: "BUT in Computer Science student at IUT Montpellier-Sète.",
       internship: "Looking for an 8–10 week internship from mid-June 2027.",
       navLabel: "Site map",
-      linksLabel: "External links and CV",
+      linksLabel: "Useful links",
     },
     contactCta: {
       title: "Get in touch",

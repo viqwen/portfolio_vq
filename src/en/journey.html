@@ -1,10 +1,10 @@
 ---
-title: Journey & CV
+title: Journey
 contactCta: true
 ---
 
 <header class="page-heading">
-  <h1>Journey & CV</h1>
+  <h1>Journey</h1>
   <p class="page-intro">
     A foundation in mathematics, hands-on software projects and an international outlook.
   </p>
@@ -64,6 +64,7 @@ contactCta: true
     </div>
   </li>
 </ol>
+{%- if site.showCv %}
 <section class="page-section split-section" aria-labelledby="cv-title">
   <h2 id="cv-title">CV</h2>
   <div>
@@ -76,9 +77,6 @@ contactCta: true
         CV in French (PDF)
       </a>
     </div>
-    <p class="note">
-      These are the current supplied CVs. Their internship dates and graduation year still need
-      updating to match this website.
-    </p>
   </div>
 </section>
+{%- endif %}
