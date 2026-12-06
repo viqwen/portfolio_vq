@@ -1,0 +1,46 @@
+export default {
+  fr: {
+    otherLang: "en",
+    description:
+      "Moi, c’est Vincent, étudiant en informatique à Montpellier. J’aime résoudre des problèmes, concevoir des applications utiles et apprendre en équipe.",
+    skipLink: "Aller au contenu",
+    homeLabel: "Accueil",
+    navLabel: "Navigation principale",
+    nav: [
+      { section: "index", label: "Accueil" },
+      { section: "about", label: "Présentation" },
+      { section: "journey", label: "Parcours & CV" },
+      { section: "projects", label: "Réalisations" },
+      { section: "contact", label: "Contact" },
+    ],
+    switchLabel: "Switch to English",
+    contactLabel: "Me contacter",
+    tagline: "Informatique & ambition collective",
+    copyright: "© 2026 · Conçu avec soin à Montpellier.",
+    introLabel: "Bienvenue",
+    introSkip: "Passer ↗",
+    introReplay: "Revoir l’introduction",
+  },
+  en: {
+    otherLang: "fr",
+    description:
+      "I’m Vincent, a computer science student in Montpellier. I enjoy solving problems, building useful applications, and learning alongside a team.",
+    skipLink: "Skip to content",
+    homeLabel: "Home",
+    navLabel: "Main navigation",
+    nav: [
+      { section: "index", label: "Home" },
+      { section: "about", label: "About" },
+      { section: "journey", label: "Journey & CV" },
+      { section: "projects", label: "Projects" },
+      { section: "contact", label: "Contact" },
+    ],
+    switchLabel: "Passer en français",
+    contactLabel: "Get in touch",
+    tagline: "Computer science & collective ambition",
+    copyright: "© 2026 · Made with care in Montpellier.",
+    introLabel: "Welcome",
+    introSkip: "Skip ↗",
+    introReplay: "Replay introduction",
+  },
+};

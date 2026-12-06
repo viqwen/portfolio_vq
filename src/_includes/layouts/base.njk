@@ -1,0 +1,53 @@
+{%- set t = i18n[lang] -%}
+<!doctype html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="{{ site.themeColor }}">
+    <meta name="description" content="{{ t.description }}">
+    <title>{{ title }} — {{ site.author }}</title>
+    <link rel="icon" href="{{ root }}assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="{{ t.otherLang }}" href="{{ alternateUrl }}">
+    <link rel="stylesheet" href="{{ root }}assets/css/style.css">
+    <script defer src="{{ root }}assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{{ t.skipLink }}</a>
+    {%- if withIntro %}
+    <div class="intro-overlay" hidden role="dialog" aria-modal="true" aria-label="{{ t.introLabel }}">
+      <button class="intro-skip" type="button">{{ t.introSkip }}</button>
+      <div class="intro-ball" aria-hidden="true"></div>
+      <div class="intro-wave" aria-hidden="true"></div>
+      <div class="intro-signature">{{ site.author }}<span>LEARN. BUILD. PLAY. REPEAT.</span></div>
+    </div>
+    {%- endif %}
+    <header class="site-header">
+      <a class="brand" href="{{ root }}{{ lang }}/index.html" aria-label="{{ site.author }} — {{ t.homeLabel }}">vq<span>.</span></a>
+      <nav class="main-nav" aria-label="{{ t.navLabel }}">
+        {%- for item in t.nav %}
+        <a href="{{ root }}{{ lang }}/{{ item.section }}.html"{% if item.section == section %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- endfor %}
+      </nav>
+      <div class="header-actions">
+        <a class="language-switch" href="{{ alternateUrl }}" lang="{{ t.otherLang }}" hreflang="{{ t.otherLang }}" aria-label="{{ t.switchLabel }}" data-language="{{ t.otherLang }}"><span class="active-lang">{{ lang | upper }}</span><span class="lang-divider">/</span>{{ t.otherLang | upper }}</a>
+        <a class="header-contact" href="{{ root }}{{ lang }}/contact.html" aria-label="{{ t.contactLabel }}">↗</a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      {{ content | trim | safe }}
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="{{ root }}{{ lang }}/index.html" aria-label="{{ site.author }} — {{ t.homeLabel }}">vq<span>.</span></a>
+      <div><strong>{{ site.author }}</strong><span>{{ t.tagline }}</span></div>
+      <p>{{ t.copyright }}</p>
+      <div class="footer-links">
+        <a href="{{ site.linkedin }}">LinkedIn ↗</a>
+        <a href="{{ site.github }}">GitHub ↗</a>
+        {%- if withIntro %}
+        <button type="button" data-replay hidden>{{ t.introReplay }}</button>
+        {%- endif %}
+      </div>
+    </footer>
+  </body>
+</html>
