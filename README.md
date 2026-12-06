@@ -1,104 +1,158 @@
 # Portfolio — Vincent Quintin
 
-Portfolio statique bilingue, sans dépendance, compilation, police externe ni service tiers. HTML, CSS et JavaScript natifs ; publication possible directement avec GitHub Pages.
+Portfolio bilingue (français / anglais) généré avec [Eleventy](https://www.11ty.dev/). Le site
+publié est du HTML et du CSS statiques, avec un peu de JavaScript natif : aucun framework, aucune
+police externe, aucun service tiers.
 
-## Tester en local
+## Démarrer
 
-À la racine du projet :
+Prérequis : Node.js 20 ou plus récent.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+npm install
+npm start
 ```
 
-Ouvrir http://127.0.0.1:8000/. Arrêter le serveur avec `Ctrl+C`.
+`npm start` lance un serveur local avec rechargement automatique (adresse affichée dans le
+terminal, généralement http://localhost:8080/).
 
-La première visite mène à l’anglais. Le bouton de langue mémorise le choix sur ce navigateur. Les liens explicites `/en/…` ou `/fr/…` gardent leur langue pour rester partageables. Sans JavaScript, la racine propose les deux langues et toutes les pages, navigations et téléchargements restent accessibles. Utiliser un serveur local pour vérifier l’ensemble des fonctionnalités.
+| Commande         | Rôle                                                                             |
+| ---------------- | -------------------------------------------------------------------------------- |
+| `npm start`      | Serveur de développement                                                         |
+| `npm run build`  | Génère le site dans `_site/`                                                     |
+| `npm run format` | Formate le code avec Prettier                                                    |
+| `npm run check`  | Vérifie le formatage, le CSS (Stylelint), génère le site et valide le HTML final |
+
+Lancer `npm run check` avant chaque commit. Le même contrôle s’exécute sur GitHub à chaque push.
 
 ## Organisation
 
-- `en/` et `fr/` : pages HTML complètes, avec quatre analyses sous `projects/`.
-- `assets/css/style.css` : palette, composants, responsive et animations.
-- `assets/js/main.js` : introduction, filtres et portrait facultatif.
-- `assets/js/entry.js` : choix de langue à l’entrée.
-- `assets/cv/` : les deux PDF publics.
-- `assets/projects/<projet>/` : captures et autres traces à ajouter.
-- `assets/images/` : favicon et futur portrait.
-- `Info VQ/` : documents de travail fournis ; pas utilisés directement par les pages.
+```text
+src/
+  _data/
+    site.js              Nom, liens LinkedIn/GitHub, portrait facultatif
+    i18n.js              Libellés d’interface FR/EN (menu, pied de page, boutons…)
+    projects.js          Les quatre projets principaux, en FR et EN
+    eleventyComputed.js  Chemins relatifs, page courante, projet affiché
+  _includes/
+    layouts/base.njk     <head>, en-tête, pied de page : écrits une seule fois
+    layouts/project.njk  En-tête commun des pages projet
+    partials/            Liste des projets, bloc de contact
+  fr/, en/               Une page par fichier ; projects/ contient les analyses
+  index.html             Page d’entrée (redirige vers la langue mémorisée)
+assets/
+  css/style.css          Styles (couleurs et tailles dans :root)
+  js/main.js             Menu mobile, filtres des projets, mémorisation de la langue
+  js/entry.js            Choix de la langue sur la page d’entrée
+  fonts/                 Fraunces et Hanken Grotesk (licence SIL OFL)
+  cv/, images/, projects/
+```
+
+Les adresses publiées restent `fr/about.html`, `fr/projects/nuit-info.html`, etc. Tous les liens
+sont relatifs : le site fonctionne dans un sous-dossier GitHub Pages sans domaine codé en dur.
 
 ## Modifier les contenus
 
-Éditer directement le texte HTML dans les pages anglaises **et** françaises. Les pages sont indépendantes : aucune génération nécessaire. Les contenus répétitifs de l’accueil et de la galerie doivent être mis à jour en même temps que la page projet. Les balises `data-*`, les chemins, les identifiants et les classes servent aux interactions ; conserver leur structure.
+- **Texte d’une page** : `src/fr/<page>.html` **et** `src/en/<page>.html`.
+- **Un projet** (titre, type, résumé, technologies, informations) : `src/_data/projects.js`.
+  L’accueil, la page Réalisations et l’en-tête de la page projet se mettent à jour ensemble.
+- **Menu, pied de page, libellés** : `src/_data/i18n.js`.
+- **Liens LinkedIn / GitHub** : `src/_data/site.js`.
 
 Projets principaux :
 
-1. `projects/alumni-scrum.html` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
-2. `projects/nuit-info.html` : Nuit de l’Info 2025 et distinction au défi de 42 Lyon.
-3. `projects/code-game-jam.html` : prototype Godot/C# en 48 h.
-4. `projects/controverse-ia.html` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
+1. `alumni-scrum` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
+2. `nuit-info` : Nuit de l’Info 2025 et distinction au défi de 42 Lyon.
+3. `code-game-jam` : prototype Godot/C# en 48 h.
+4. `controverse-ia` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
 
-Dominion et Blackjack figurent en complément dans la galerie. Le BIP à Tallinn est dans le parcours. Pour chaque page projet, compléter la contribution personnelle, les difficultés réellement résolues et les traces commentées. Les visuels de cartes sont des illustrations conceptuelles, pas des captures ou des preuves de réalisation.
+Dominion et Blackjack figurent dans « D’autres explorations » sur la page Réalisations. Le BIP à
+Tallinn est dans le parcours. Pour chaque page projet, compléter la contribution personnelle, les
+difficultés réellement résolues et les traces commentées.
+
+### Ajouter les preuves commentées
+
+Déposer les images dans `assets/projects/<projet>/`, avec des noms simples, par exemple
+`formulaire-candidature.webp`. Dans les deux pages projet, remplacer un bloc
+`figure.evidence-placeholder` par :
+
+```html
+<figure class="project-evidence">
+  <img
+    src="../../assets/projects/alumni-scrum/formulaire-candidature.webp"
+    alt="Formulaire de candidature alumni avec ses champs et sa validation"
+    width="1200"
+    height="800"
+    loading="lazy"
+  />
+  <figcaption>
+    Expliquer ce que la trace montre, le choix technique et la contribution personnelle.
+  </figcaption>
+</figure>
+```
+
+Adapter l’alternative et le commentaire à chaque preuve. Une fois les preuves présentes, actualiser
+la phrase d’introduction de la section « Traces et explications » et les mentions « Analyse en
+cours de rédaction » dans `src/_data/projects.js`.
+
+### Ajouter le portrait
+
+1. Déposer la photo sous `assets/images/portrait.jpg` (format portrait, 720 × 900 px conseillé).
+2. Dans `src/_data/site.js`, renseigner `portrait: "portrait.jpg"`.
+
+La page Présentation affiche alors la photo à côté du texte. Sans portrait, la page n’affiche aucun
+emplacement vide.
 
 ### Remplacer les CV
 
-Remplacer les PDF suivants en conservant leurs noms :
+Remplacer les PDF en conservant leurs noms :
 
 - `assets/cv/cv-vincent-quintin-en.pdf`
 - `assets/cv/cv-vincent-quintin-fr.pdf`
 
-Les boutons n’ont pas besoin d’être modifiés. Les versions publiques ont été expurgées de l’adresse e-mail ; conserver cette précaution lors des remplacements. Les originaux restent dans le dossier local ignoré `Info VQ/`. Les CV fournis indiquent encore un stage en 2026 et une fin de BUT en 2028 ; les pages reprennent les dates confirmées de 2027. Corriger les PDF puis retirer la note d’actualisation dans les deux pages `journey.html`.
+Les versions publiques ont été expurgées de l’adresse e-mail ; conserver cette précaution. Les CV
+fournis indiquent encore un stage en 2026 et une fin de BUT en 2028 alors que le site indique 2027.
+Après correction des PDF, retirer la note d’actualisation dans les deux pages `journey.html`. Le
+téléphone n’apparaît sur aucune page, mais figure encore dans les PDF.
 
-Le téléphone n’est affiché dans aucune page HTML. Les PDF fournis le contiennent toujours : modifier les PDF si tu souhaites également le retirer de ces documents téléchargeables.
+## Design
 
-### Ajouter le portrait
+- Direction éditoriale sobre : Fraunces pour les titres, Hanken Grotesk pour le texte, hébergées
+  dans `assets/fonts/` (licence SIL OFL, fichiers de licence fournis).
+- Texte courant à 18 px, aucun texte sous 15 px sur ordinateur.
+- Couleurs dans `:root` (`style.css`) ; contrastes du texte supérieurs à 4,5:1.
+- Sur mobile, le menu se replie derrière un bouton « Menu » (Échap le referme). Sans JavaScript, le
+  menu reste affiché et les filtres sont masqués.
 
-1. Déposer la photo sous `assets/images/portrait.jpg`.
-2. Dans `en/about.html` et `fr/about.html`, remplacer `data-portrait=""` par `data-portrait="../assets/images/portrait.jpg"`.
-3. Le portrait remplacera le monogramme si le fichier est disponible. Le nom est utilisé comme alternative textuelle ; adapter si nécessaire.
-
-### Ajouter les preuves commentées
-
-Déposer les images dans `assets/projects/<projet>/`, avec des noms simples, par exemple `formulaire-candidature.webp`. Dans les deux pages projet, remplacer un bloc `figure.evidence-placeholder` par une figure contenant une image et son commentaire :
-
-```html
-<figure class="project-evidence">
-  <img src="../../assets/projects/alumni-scrum/formulaire-candidature.webp"
-       alt="Formulaire de candidature alumni avec ses champs et sa validation"
-       width="1200" height="800" loading="lazy">
-  <figcaption>Expliquer ce que la trace montre, le choix technique et la contribution personnelle.</figcaption>
-</figure>
-```
-
-Adapter l’alternative et le commentaire à chaque preuve. Utiliser de vraies traces et préciser le rôle individuel dans le travail collectif. Actualiser aussi la mention « Traces à ajouter » et l’avertissement de la section une fois les preuves présentes. Le contenu provisoire est honnête mais ne satisfait pas encore la totalité des critères d’analyse et de preuve du barème.
-
-### Ajuster le design
-
-Les couleurs sont définies dans `:root` au début de `style.css`. Les polices sont locales au système. L’introduction dure 2,5 secondes, se joue une fois par navigateur et peut être passée avec le bouton ou `Échap`, puis revue depuis le pied de l’accueil. La préférence système de réduction des animations la désactive. En cas de stockage bloqué, la navigation fonctionne mais la mémorisation ne peut pas être garantie.
+Stylelint utilise `stylelint-config-standard`, sans la règle `no-descending-specificity` : elle
+compare des sélecteurs de composants différents qui ne ciblent jamais les mêmes éléments.
+html-validate laisse à Prettier les règles de pure forme (`doctype-style`, `void-style`).
 
 ## Publier sur GitHub Pages
 
-1. Créer un dépôt GitHub, par exemple `portfolio`, puis y envoyer les fichiers publics du site.
-2. **Ne pas envoyer `Info VQ/`** sans examiner ses documents : ils contiennent des données et notes de travail. Pour un premier envoi, sélectionner explicitement les fichiers du site :
+Le workflow `.github/workflows/deploy.yml` vérifie le site à chaque push et pull request, puis le
+publie à chaque push sur `main`.
 
-   ```sh
-   git add index.html en fr assets README.md .gitignore .nojekyll
-   git commit -m "Create bilingual portfolio"
-   ```
+Réglage à faire **une fois** dans le dépôt GitHub : **Settings → Pages → Build and deployment →
+Source : GitHub Actions**.
 
-3. Relier le dépôt local au dépôt GitHub puis pousser la branche choisie. Les commandes exactes de liaison sont proposées par GitHub à la création du dépôt.
-4. Dans **Settings → Pages**, choisir **Deploy from a branch**, la branche utilisée et le dossier **/(root)**, puis enregistrer.
-5. Après publication, ouvrir l’adresse indiquée par GitHub Pages, généralement `https://viqwen.github.io/portfolio/`.
-
-Les liens relatifs sont adaptés à un sous-dossier de dépôt ; pas de domaine codé en dur. `.nojekyll` évite un traitement Jekyll. Aucune publication n’a été effectuée automatiquement.
+Le dossier `_site/` est généré : il n’est pas versionné.
 
 ## Vérifications avant le rendu
 
-- Tester les deux langues, chaque carte projet, les liens LinkedIn/GitHub et les deux téléchargements PDF.
+- `npm run check` sans erreur.
+- Tester les deux langues, chaque page projet, les liens LinkedIn/GitHub et les deux PDF.
 - Parcourir au clavier avec Tab, Entrée et Échap ; tester le lien d’évitement.
-- Tester sur mobile à partir de 320 px et sur ordinateur, avec et sans réduction des animations.
-- Confirmer les dates, corriger les CV et compléter les traces commentées ainsi que les contributions individuelles.
-- Ajouter le portrait et les photos de Tallinn si souhaité ; aucun portrait fictif n’est utilisé.
-- Vérifier les versions françaises et anglaises après chaque mise à jour.
+- Tester sur mobile à partir de 320 px et sur ordinateur.
+- Confirmer les dates, corriger les CV et compléter les traces commentées ainsi que les
+  contributions individuelles.
 
 ## Contact public
 
-Le site utilise LinkedIn comme canal de contact. Aucune adresse e-mail ni lien de messagerie n’est inclus dans les pages ou scripts publics. Les copies publiques des CV ne contiennent pas non plus cette adresse.
+Le site utilise LinkedIn comme canal de contact. Aucune adresse e-mail ni lien de messagerie n’est
+inclus dans les pages, les scripts ou les CV publics.
+
+## Documents privés
+
+`Info VQ/` (ignoré par Git) contient les documents de travail fournis ; ils ne sont pas utilisés
+par le site et ne doivent pas être publiés sans examen.
