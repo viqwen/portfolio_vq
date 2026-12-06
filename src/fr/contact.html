@@ -1,47 +1,38 @@
 ---
-title: "Contact"
+title: Contact
 ---
 
 <header class="page-heading">
-  <p class="eyebrow">Me contacter</p>
-  <h1>Tout commence par un échange.</h1>
+  <h1>Contact</h1>
   <p class="page-intro">
     Une opportunité de stage, un projet ou une question ? N’hésitez pas à me contacter.
   </p>
 </header>
-<section class="contact-layout">
-  <div class="contact-main">
-    <p class="eyebrow">ÉCHANGEONS SUR LINKEDIN</p>
-    <h2 class="contact-channel-title">Un premier contact,<br />un nouvel échange.</h2>
-    <p class="contact-channel-description">
-      Pour une proposition de stage ou une question, contactez-moi directement sur LinkedIn.
-    </p>
-    <a class="button primary" href="https://www.linkedin.com/in/vincent-quintin"
-      >Me contacter sur LinkedIn <span aria-hidden="true">↗</span></a
-    >
-    <div class="social-list">
-      <p class="eyebrow">Retrouvez-moi en ligne</p>
-      <a href="https://www.linkedin.com/in/vincent-quintin"
-        ><span class="social-icon" aria-hidden="true">in</span
-        ><span><strong>LinkedIn</strong><small>vincent-quintin</small></span
-        ><span aria-hidden="true">↗</span></a
-      ><a href="https://github.com/viqwen"
-        ><span class="social-icon git-icon" aria-hidden="true">&lt;/&gt;</span
-        ><span><strong>GitHub</strong><small>viqwen</small></span
-        ><span aria-hidden="true">↗</span></a
-      >
-    </div>
+<div class="contact-layout">
+  <section aria-labelledby="linkedin-title">
+    <h2 id="linkedin-title">Échangeons sur LinkedIn</h2>
+    <p>Pour une proposition de stage ou une question, contactez-moi directement sur LinkedIn.</p>
+    <p><a class="button" href="{{ site.linkedin }}">Me contacter sur LinkedIn</a></p>
+    <h3>Retrouvez-moi en ligne</h3>
+    <ul class="link-list">
+      <li><a href="{{ site.linkedin }}">LinkedIn</a> <span>vincent-quintin</span></li>
+      <li><a href="{{ site.github }}">GitHub</a> <span>viqwen</span></li>
+    </ul>
+  </section>
+  <div class="contact-facts">
+    <p class="availability">En recherche de stage · Juin 2027</p>
+    <dl>
+      <div>
+        <dt>Prochaine étape</dt>
+        <dd>Stage en développement logiciel<br />8–10 semaines · dès mi-juin 2027</dd>
+      </div>
+      <div>
+        <dt>Localisation</dt>
+        <dd>Montpellier, France</dd>
+      </div>
+    </dl>
+    <a class="text-link" href="../assets/cv/cv-vincent-quintin-fr.pdf" download>
+      Télécharger le CV (PDF)
+    </a>
   </div>
-  <aside class="contact-aside">
-    <p class="availability"><span></span>En recherche de stage · Juin 2027</p>
-    <p class="eyebrow">PROCHAINE ÉTAPE</p>
-    <h2>Stage en développement logiciel</h2>
-    <p>8–10 semaines · dès mi-juin 2027</p>
-    <hr />
-    <p class="eyebrow">LOCALISATION</p>
-    <p>Montpellier, France</p>
-    <a class="underlined" href="../assets/cv/cv-vincent-quintin-fr.pdf" download
-      >Télécharger le CV ↓</a
-    >
-  </aside>
-</section>
+</div>

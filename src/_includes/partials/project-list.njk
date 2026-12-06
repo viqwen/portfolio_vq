@@ -1,0 +1,15 @@
+{#- Project rows shared by the home and projects pages, always under an <h2>. -#}
+{%- set t = i18n[lang] -%}
+<ul class="project-list">
+  {%- for item in projects %}
+  {%- set p = item[lang] %}
+  <li class="project-row" data-category="{{ item.categories | join(' ') }}">
+    <p class="project-kind">{{ p.kind }}{% if item.inProgress %}<br><span class="status">{{ t.projects.inProgress }}</span>{% endif %}</p>
+    <div>
+      <h3 class="project-title"><a href="{{ root }}{{ lang }}/projects/{{ item.slug }}.html">{{ p.title }}</a></h3>
+      <p>{{ p.summary }}</p>
+    </div>
+    <p class="project-stack"><span class="sr-only">{{ t.projects.stackLabel }}</span> {{ p.stack | join(" · ") }}</p>
+  </li>
+  {%- endfor %}
+</ul>

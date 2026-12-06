@@ -1,197 +1,41 @@
 ---
-title: "Home"
-withIntro: true
+title: Home
+contactCta: true
 ---
 
 <section class="hero">
-  <div class="hero-copy">
-    <p class="availability"><span></span>Open to an internship · June 2027</p>
-    <p class="eyebrow">COMPUTER SCIENCE STUDENT & VOLLEYBALL ATHLETE</p>
-    <h1>Good software.<br />Great <em>teamwork.</em></h1>
-    <p class="hero-intro">
-      I’m Vincent, a computer science student in Montpellier. I enjoy solving problems, building
-      useful applications, and learning alongside a team.
-    </p>
-    <div class="button-row">
-      <a class="button primary" href="projects.html"
-        >Explore my work <span aria-hidden="true">↗</span></a
-      ><a class="button text-button" href="../assets/cv/cv-vincent-quintin-en.pdf" download
-        >Download CV <span aria-hidden="true">↓</span></a
-      >
-    </div>
+  <p class="kicker">Computer science student & volleyball athlete</p>
+  <h1>Vincent Quintin</h1>
+  <p class="hero-intro">
+    I’m Vincent, a computer science student in Montpellier. I enjoy solving problems, building
+    useful applications, and learning alongside a team.
+  </p>
+  <p class="availability">Open to an internship · June 2027</p>
+  <div class="actions">
+    <a class="button" href="projects.html">Explore my work</a>
+    <a class="text-link" href="../assets/cv/cv-vincent-quintin-en.pdf" download>
+      Download CV (PDF)
+    </a>
   </div>
-  <div class="hero-art" aria-hidden="true">
-    <span class="orbit-label orbit-top">CURIOUS MIND.</span>
-    <div class="hero-orbit"></div>
-    <div class="big-ball">
-      <div></div>
-      <i></i>
-    </div>
-    <div class="small-ball"></div>
-    <span class="hero-spark">✳</span>
-    <div class="code-note">
-      <span>01 — THE MINDSET</span><code>learn. build.<br />play. repeat.</code>
-    </div>
-    <span class="orbit-label orbit-bottom">COLLECTIVE SPIRIT.</span>
-  </div>
-  <div class="hero-baseline">
-    <span>MONTPELLIER, FRANCE</span><span>JAVA · PHP · SQL · TEAMWORK</span
-    ><a href="#selected" aria-label="Selected work">↓</a>
-  </div>
+  <ul class="hero-facts">
+    <li>Montpellier, France</li>
+    <li>Java · PHP · SQL · Teamwork</li>
+  </ul>
 </section>
-<section class="work-section" id="selected">
-  <div class="section-top">
-    <div>
-      <p class="eyebrow">01 / Selected work</p>
-      <h2>Different challenges.<br />The same curiosity.</h2>
-    </div>
-    <a class="underlined" href="projects.html">All projects ↗</a>
+<section class="page-section" aria-labelledby="projects-title">
+  <div class="section-heading">
+    <h2 id="projects-title">Projects</h2>
+    <a class="text-link" href="projects.html">All projects</a>
   </div>
-  <div class="project-grid">
-    <article class="project-card" data-category="web team">
-      <a class="card-link" href="projects/alumni-scrum.html"
-        ><div
-          class="project-art art-0"
-          role="img"
-          aria-label="Conceptual project illustration: Alumni platform"
-        >
-          <span class="art-index">01 / ALUMNI / CONNECT</span>
-          <div class="mini-window">
-            <div class="window-bar"><i></i><i></i><i></i><span>alumni.connect</span></div>
-            <div class="app-layout">
-              <div class="app-sidebar"><b>al.</b><span></span><span></span><span></span></div>
-              <div class="app-body">
-                <span class="app-greeting">Hello, alumni.</span>
-                <div class="app-lines"></div>
-                <div class="app-tiles">
-                  <div><b>↗</b><small>Connect</small></div>
-                  <div><b>◎</b><small>Meet</small></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <span class="floating-label">&lt;/&gt; MVC</span>
-        </div>
-        <div class="card-info">
-          <div class="card-kicker">
-            WEB APPLICATION <span class="status-dot"></span> In progress
-          </div>
-          <h3>Alumni platform<span class="card-arrow" aria-hidden="true">↗</span></h3>
-          <p>
-            A team of five. A PHP application. Two-week sprints to connect graduates and IUT
-            departments.
-          </p>
-          <div class="tags">
-            <span>PHP</span><span>MVC</span><span>Docker</span><span>Scrum</span>
-          </div>
-          <span class="sr-only">Explore project</span>
-        </div></a
-      >
-    </article>
-    <article class="project-card" data-category="web team">
-      <a class="card-link" href="projects/nuit-info.html"
-        ><div
-          class="project-art art-1"
-          role="img"
-          aria-label="Conceptual project illustration: Nuit de l’Info 2025"
-        >
-          <span class="art-index">02 / NIRD / THE CHAIN</span>
-          <div class="chain-node node-one">&lt;/&gt;</div>
-          <div class="chain-link"></div>
-          <div class="chain-node node-two">{ }</div>
-          <div class="chain-node node-three">↗</div>
-          <div class="award">3<sup>rd</sup><small>42 LYON CHALLENGE</small></div>
-        </div>
-        <div class="card-info">
-          <div class="card-kicker">OVERNIGHT HACKATHON</div>
-          <h3>Nuit de l’Info 2025<span class="card-arrow" aria-hidden="true">↗</span></h3>
-          <p>
-            A web platform for responsible digital technology, and a bronze medal in the 42 Lyon
-            challenge.
-          </p>
-          <div class="tags"><span>Web</span><span>Git</span><span>Rube Goldberg</span></div>
-          <span class="sr-only">Explore project</span>
-        </div></a
-      >
-    </article>
-    <article class="project-card" data-category="game team">
-      <a class="card-link" href="projects/code-game-jam.html"
-        ><div
-          class="project-art art-2"
-          role="img"
-          aria-label="Conceptual project illustration: Code Game Jam"
-        >
-          <span class="art-index">03 / PLAY / EXPLORE</span>
-          <div class="game-moon"></div>
-          <div class="game-orbit"></div>
-          <div class="game-platform p-one"></div>
-          <div class="game-platform p-two"></div>
-          <div class="game-character"><i></i><i></i></div>
-          <span class="game-star s-one">✦</span><span class="game-star s-two">✦</span
-          ><span class="game-caption">48 HOURS. ONE WORLD.</span>
-        </div>
-        <div class="card-info">
-          <div class="card-kicker">48-HOUR GAME JAM</div>
-          <h3>Code Game Jam<span class="card-arrow" aria-hidden="true">↗</span></h3>
-          <p>Building a video game prototype together in just 48 hours, with Godot and C#.</p>
-          <div class="tags"><span>Godot</span><span>C#</span><span>Git</span></div>
-          <span class="sr-only">Explore project</span>
-        </div></a
-      >
-    </article>
-    <article class="project-card" data-category="web team">
-      <a class="card-link" href="projects/controverse-ia.html"
-        ><div
-          class="project-art art-3"
-          role="img"
-          aria-label="Conceptual project illustration: AI controversy website"
-        >
-          <span class="art-index">04 / AI / PERSPECTIVES</span>
-          <div class="editorial-cover">
-            <span>THE AI QUESTION</span>
-            <div class="editorial-sculpture"><i></i><i></i><i></i></div>
-            <b>Progress.<br />At what cost?</b><small>ETHICS / TECHNOLOGY / SOCIETY</small>
-          </div>
-          <div class="editorial-dot"></div>
-        </div>
-        <div class="card-info">
-          <div class="card-kicker">EDITORIAL WEBSITE</div>
-          <h3>AI controversy website<span class="card-arrow" aria-hidden="true">↗</span></h3>
-          <p>
-            An accessible editorial website exploring generative AI, built with HTML and pure CSS.
-          </p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>Accessibility</span></div>
-          <span class="sr-only">Explore project</span>
-        </div></a
-      >
-    </article>
-  </div>
+  {% include "partials/project-list.njk" %}
 </section>
-<section class="about-teaser">
-  <div class="monogram-art" aria-hidden="true">
-    <span>V<span>Q</span></span
-    ><i>CODE & COURT</i>
-  </div>
+<section class="page-section split-section" aria-labelledby="about-title">
+  <h2 id="about-title">About</h2>
   <div>
-    <p class="eyebrow">02 / A little about me</p>
-    <h2>A developer’s curiosity.<br />An athlete’s discipline.</h2>
     <p>
       Between software development and high-level volleyball, I’m learning to bring the same focus,
       consistency and team spirit to everything I do.
     </p>
-    <a class="underlined" href="about.html">Get to know me ↗</a>
+    <a class="text-link" href="about.html">Get to know me</a>
   </div>
-</section>
-<section class="contact-banner">
-  <div>
-    <p class="eyebrow">LET’S BUILD SOMETHING TOGETHER</p>
-    <h2>A new challenge?<br /><em>Let’s talk.</em></h2>
-    <p>Looking for a software development internship of 8–10 weeks, starting in mid-June 2027.</p>
-  </div>
-  <a
-    class="round-link"
-    href="https://www.linkedin.com/in/vincent-quintin"
-    aria-label="Contact me on LinkedIn"
-    >↗</a
-  >
 </section>

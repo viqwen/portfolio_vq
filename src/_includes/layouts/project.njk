@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+---
+{%- set t = i18n[lang] -%}
+<a class="back-link" href="../projects.html">← {{ t.projects.back }}</a>
+<header class="page-heading">
+  <p class="kicker">{{ project.kind }}</p>
+  <h1>{{ project.title }}</h1>
+  <p class="page-intro">{{ project.summary }}</p>
+</header>
+<ul class="project-facts">
+  {%- for fact in project.facts %}
+  <li>{{ fact }}</li>
+  {%- endfor %}
+  {%- if project.inProgress %}
+  <li>{{ t.projects.inProgress }}</li>
+  {%- endif %}
+</ul>
+<p class="project-stack"><span class="label">{{ t.projects.stackLabel }}</span> {{ project.stack | join(" · ") }}</p>
+<div class="prose case-study">
+  {{ content | trim | safe }}
+</div>
+<a class="next-project" href="{{ nextProject.slug }}.html">
+  <span>{{ t.projects.next }}</span>
+  <strong>{{ nextProject.title }}</strong>
+</a>

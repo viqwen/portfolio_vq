@@ -6,48 +6,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="{{ site.themeColor }}">
     <meta name="description" content="{{ t.description }}">
-    <title>{{ title }} — {{ site.author }}</title>
+    <title>{{ title or project.title }} — {{ site.author }}</title>
     <link rel="icon" href="{{ root }}assets/images/favicon.svg" type="image/svg+xml">
     <link rel="alternate" hreflang="{{ t.otherLang }}" href="{{ alternateUrl }}">
+    <link rel="preload" href="{{ root }}assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ root }}assets/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ root }}assets/css/style.css">
     <script defer src="{{ root }}assets/js/main.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">{{ t.skipLink }}</a>
-    {%- if withIntro %}
-    <div class="intro-overlay" hidden role="dialog" aria-modal="true" aria-label="{{ t.introLabel }}">
-      <button class="intro-skip" type="button">{{ t.introSkip }}</button>
-      <div class="intro-ball" aria-hidden="true"></div>
-      <div class="intro-wave" aria-hidden="true"></div>
-      <div class="intro-signature">{{ site.author }}<span>LEARN. BUILD. PLAY. REPEAT.</span></div>
-    </div>
-    {%- endif %}
     <header class="site-header">
-      <a class="brand" href="{{ root }}{{ lang }}/index.html" aria-label="{{ site.author }} — {{ t.homeLabel }}">vq<span>.</span></a>
-      <nav class="main-nav" aria-label="{{ t.navLabel }}">
-        {%- for item in t.nav %}
-        <a href="{{ root }}{{ lang }}/{{ item.section }}.html"{% if item.section == section %} aria-current="page"{% endif %}>{{ item.label }}</a>
-        {%- endfor %}
+      <a class="brand" href="{{ root }}{{ lang }}/index.html">{{ site.author }}</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>{{ t.menu }}</button>
+      <nav class="main-nav" id="main-nav" aria-label="{{ t.navLabel }}">
+        <ul>
+          {%- for item in t.nav %}
+          <li><a href="{{ root }}{{ lang }}/{{ item.section }}.html"{% if item.section == section %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
       </nav>
-      <div class="header-actions">
-        <a class="language-switch" href="{{ alternateUrl }}" lang="{{ t.otherLang }}" hreflang="{{ t.otherLang }}" aria-label="{{ t.switchLabel }}" data-language="{{ t.otherLang }}"><span class="active-lang">{{ lang | upper }}</span><span class="lang-divider">/</span>{{ t.otherLang | upper }}</a>
-        <a class="header-contact" href="{{ root }}{{ lang }}/contact.html" aria-label="{{ t.contactLabel }}">↗</a>
-      </div>
+      <a class="language-switch" href="{{ alternateUrl }}" lang="{{ t.otherLang }}" hreflang="{{ t.otherLang }}" aria-label="{{ t.switchLabel }}" data-language="{{ t.otherLang }}"><span class="active-lang">{{ lang | upper }}</span> / {{ t.otherLang | upper }}</a>
     </header>
     <main id="main" tabindex="-1">
       {{ content | trim | safe }}
+      {%- if contactCta %}
+      {% include "partials/contact-cta.njk" %}
+      {%- endif %}
     </main>
     <footer class="site-footer">
-      <a class="brand" href="{{ root }}{{ lang }}/index.html" aria-label="{{ site.author }} — {{ t.homeLabel }}">vq<span>.</span></a>
-      <div><strong>{{ site.author }}</strong><span>{{ t.tagline }}</span></div>
-      <p>{{ t.copyright }}</p>
-      <div class="footer-links">
-        <a href="{{ site.linkedin }}">LinkedIn ↗</a>
-        <a href="{{ site.github }}">GitHub ↗</a>
-        {%- if withIntro %}
-        <button type="button" data-replay hidden>{{ t.introReplay }}</button>
-        {%- endif %}
+      <div class="footer-about">
+        <p class="footer-name">{{ site.author }}</p>
+        <p>{{ t.footer.summary }}</p>
+        <p>{{ t.footer.internship }}</p>
       </div>
+      <nav aria-label="{{ t.footer.navLabel }}">
+        <ul class="footer-list">
+          {%- for item in t.nav %}
+          <li><a href="{{ root }}{{ lang }}/{{ item.section }}.html">{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      <ul class="footer-list" aria-label="{{ t.footer.linksLabel }}">
+        <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+        <li><a href="{{ site.github }}">GitHub</a></li>
+        <li><a href="{{ root }}assets/cv/{{ t.cv.file }}" download>{{ t.cv.label }}</a></li>
+      </ul>
+      <p class="footer-meta">© 2026 {{ site.author }}</p>
     </footer>
   </body>
 </html>
