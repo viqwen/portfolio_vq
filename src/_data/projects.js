@@ -3,29 +3,27 @@
 export default [
   {
     slug: "musee-temporel",
-    categories: ["web"],
     repo: "https://github.com/Daito998/CtrlZzz-Nuit-de-l-Info-2026",
     demo: "https://webinfo.iutmontp.univ-montp2.fr/~boubekaa/",
     fr: {
-      title: "Musée Temporel",
-      kind: "Nuit de l’Info 2026",
+      title: "Vers le Musée Temporel",
+      kind: "Nuit de l’Info et game jam",
       summary:
-        "Un musée virtuel et son jeu d’évasion, réalisés en une nuit par une équipe de huit, avec l’aide de l’IA.",
+        "En un an et trois défis en temps limité, je suis passé de quelques pages web à quatre salles d’un musée virtuel et à son jeu d’évasion.",
       stack: ["Travail en équipe", "Git", "IA générative", "JavaScript"],
-      facts: ["3 et 4 décembre 2026", "8 personnes", "Moins de 20 heures"],
+      facts: ["2025 et 2026", "Trois événements en équipe"],
     },
     en: {
-      title: "Musée Temporel",
-      kind: "Nuit de l’Info 2026 (hackathon)",
+      title: "The road to Musée Temporel",
+      kind: "Hackathons and game jam",
       summary:
-        "A virtual museum with its own escape game, planned, built and put online overnight by a team of eight, with the help of AI.",
+        "Three time-limited challenges in one year took me from a few web pages to four rooms of a virtual museum and its escape game.",
       stack: ["Teamwork", "Git", "Generative AI", "JavaScript"],
-      facts: ["3 and 4 December 2026", "8 people", "Under 20 hours"],
+      facts: ["2025 and 2026", "Three team events"],
     },
   },
   {
     slug: "dominion",
-    categories: ["game"],
     repo: "https://github.com/viqwen/Dominion",
     fr: {
       title: "Dominion: Seaside",
@@ -45,30 +43,7 @@ export default [
     },
   },
   {
-    slug: "nuit-info",
-    categories: ["web"],
-    repo: "https://github.com/BloomyInDev/ndi2025",
-    demo: "https://ndi2025.bastienluben.dev/",
-    fr: {
-      title: "Numérique responsable",
-      kind: "Nuit de l’Info 2025",
-      summary:
-        "Troisième place sur 110 équipes au défi de 42 Lyon, et une plateforme pour un numérique responsable.",
-      stack: ["TypeScript", "Vite", "Git", "Rube Goldberg"],
-      facts: ["Décembre 2025", "En équipe"],
-    },
-    en: {
-      title: "Responsible Technology",
-      kind: "Nuit de l’Info 2025 (hackathon)",
-      summary:
-        "Third place out of 110 teams in the 42 Lyon challenge, and a web platform for responsible digital technology.",
-      stack: ["TypeScript", "Vite", "Git", "Rube Goldberg"],
-      facts: ["December 2025", "Team project"],
-    },
-  },
-  {
     slug: "alumni-scrum",
-    categories: ["web"],
     inProgress: true,
     fr: {
       title: "Plateforme alumni",
@@ -87,28 +62,7 @@ export default [
     },
   },
   {
-    slug: "code-game-jam",
-    categories: ["game"],
-    repo: "https://github.com/Yota02/FeteDesCleick",
-    fr: {
-      title: "Code Game Jam",
-      kind: "Game jam de 30 heures",
-      summary:
-        "Une fête foraine et ses mini-jeux : un prototype créé en équipe en 30 heures, avec Godot.",
-      stack: ["Godot", "GDScript", "Git"],
-      facts: ["Janvier 2026", "30 heures", "En équipe"],
-    },
-    en: {
-      title: "Code Game Jam",
-      kind: "30-hour game jam",
-      summary: "A funfair and its mini-games: a prototype built as a team in 30 hours, with Godot.",
-      stack: ["Godot", "GDScript", "Git"],
-      facts: ["January 2026", "30 hours", "Team project"],
-    },
-  },
-  {
     slug: "controverse-ia",
-    categories: ["web"],
     repo: "https://github.com/viqwen/Site-Controverse",
     fr: {
       title: "Site Controverse IA",

@@ -32,21 +32,4 @@
       }
     });
   }
-
-  // Project filters (projects page only).
-  const filters = document.querySelector(".filters");
-  if (filters) {
-    const buttons = filters.querySelectorAll("button");
-    const rows = document.querySelectorAll(".project-row[data-category]");
-    filters.hidden = false;
-    buttons.forEach((button) => {
-      button.addEventListener("click", () => {
-        const filter = button.dataset.filter;
-        buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-        rows.forEach((row) => {
-          row.hidden = filter !== "all" && !row.dataset.category.split(" ").includes(filter);
-        });
-      });
-    });
-  }
 })();

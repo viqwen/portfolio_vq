@@ -42,13 +42,13 @@ src/
   index.html             Page d’entrée (langue mémorisée, sinon celle du navigateur)
 assets/
   css/style.css          Styles (couleurs et tailles dans :root)
-  js/main.js             Menu mobile, filtres des projets, mémorisation de la langue
+  js/main.js             Menu mobile, mémorisation de la langue
   js/entry.js            Choix de la langue sur la page d’entrée
   fonts/                 Fraunces et Hanken Grotesk (licence SIL OFL)
   images/, projects/
 ```
 
-Les adresses publiées restent `fr/about.html`, `fr/projects/nuit-info.html`, etc. Tous les liens
+Les adresses publiées restent `fr/about.html`, `fr/projects/dominion.html`, etc. Tous les liens
 sont relatifs : le site fonctionne dans un sous-dossier GitHub Pages. Seul l’aperçu du lien utilise
 l’adresse complète du site.
 
@@ -62,23 +62,20 @@ l’adresse complète du site.
 
 Projets principaux, dans l’ordre d’affichage :
 
-1. `musee-temporel` : Nuit de l’Info 2026, musée virtuel réalisé par une équipe de huit en moins de 20 h.
+1. `musee-temporel` : « Vers le Musée Temporel », une page qui raconte la Nuit de l’Info 2025 (troisième place sur 110 équipes au défi de 42 Lyon), la Code Game Jam de janvier 2026 et la Nuit de l’Info 2026. Elle utilise `wide: true` pour sa mise en page en étapes.
 2. `dominion` : jeu de cartes en Java, projet en binôme à partir d’un squelette fourni.
-3. `nuit-info` : « Numérique responsable », Nuit de l’Info 2025, troisième place sur 110 équipes au défi de 42 Lyon.
-4. `alumni-scrum` : SAÉ alumni créée à partir de zéro, PHP, MVC, Docker et Scrum ; projet en cours.
-5. `code-game-jam` : prototype Godot/GDScript en 30 h, janvier 2026.
-6. `controverse-ia` : SAÉ 1.06, recherche documentaire puis site en HTML/CSS.
+3. `alumni-scrum` : SAÉ alumni créée à partir de zéro, PHP, MVC, Docker et Scrum ; projet en cours.
+4. `controverse-ia` : SAÉ 1.06, recherche documentaire puis site en HTML/CSS.
 
 Deux champs facultatifs, à remplir avec une adresse complète, ajoutent des liens en tête de la page
 projet : `repo` (code source public) et `demo` (site en ligne). Le site du Musée Temporel et celui de
 la Nuit de l’Info 2025 sont hébergés par des coéquipiers : vérifier de temps en temps qu’ils répondent,
-et retirer `demo` sinon.
+et retirer le lien sinon (`demo` pour le musée, la page elle-même pour 2025).
 
 Blackjack figure dans « Autre projet » sur la page Réalisations. Le BIP à Tallinn est dans le parcours.
 
 Les pages ne contiennent aucun emplacement vide. Il reste à documenter, quand la matière existe : les
-difficultés réellement résolues sur les autres projets et une capture de la Code
-Game Jam en cours de partie.
+difficultés réellement résolues sur les autres projets.
 
 ### Ajouter les preuves commentées
 
@@ -151,7 +148,7 @@ renseigner `showCv: false` dans `src/_data/site.js`.
 - Texte courant à 18 px, aucun texte sous 15 px sur ordinateur.
 - Couleurs dans `:root` (`style.css`) ; contrastes du texte supérieurs à 4,5:1.
 - Sur mobile, le menu se replie derrière un bouton « Menu » (Échap le referme). Sans JavaScript, le
-  menu reste affiché et les filtres sont masqués.
+  menu reste affiché.
 
 Stylelint utilise `stylelint-config-standard`, sans la règle `no-descending-specificity` : elle
 compare des sélecteurs de composants différents qui ne ciblent jamais les mêmes éléments.

@@ -1,93 +1,227 @@
 ---
 layout: layouts/project.njk
+wide: true
 ---
 
-<section>
-  <h2>Le contexte</h2>
-  <p>
-    La Nuit de l’Info est un concours national où des équipes d’étudiants développent un projet web
-    en une nuit. Pour la 20e édition, il fallait imaginer un musée des réalisations de l’humanité
-    entre 2006 et 2046. Notre équipe, Ctrl Zzz, a créé un musée à visiter salle par salle, dont les
-    énigmes forment un jeu d’évasion.
-  </p>
-</section>
-<section>
-  <h2>Une nuit, huit personnes</h2>
-  <p>
-    Le dépôt a été ouvert le 3 décembre à 17&nbsp;h&nbsp;13 et la dernière modification date du
-    lendemain à 7&nbsp;h&nbsp;50. Pour avancer en parallèle, nous avons découpé le musée en salles
-    indépendantes : un dossier par salle, une branche par fonctionnalité et des pull requests pour
-    tout réunir.
-  </p>
-  <p>
-    Un hall en 3D, réalisé par un membre de l’équipe avec Three.js, relie les salles : le visiteur
-    s’y déplace et clique sur un tableau pour entrer. Un décor commun gardait l’ensemble cohérent.
-    Le site est statique, sans installation ni compilation, ce qui simplifiait sa mise en ligne au
-    petit matin.
-  </p>
-</section>
-<section>
-  <h2>Ma contribution</h2>
-  <p>
-    J’ai réalisé quatre salles entre 23&nbsp;h et 2&nbsp;h&nbsp;: AI Room, Fusion Room, Toaster Room
-    et Blob Room. J’ai ensuite intégré la salle de la voiture à la galerie commune, puis installé
-    notre mascotte, le chat Chatpristi, sur toutes les pages.
-  </p>
-  <p>
-    En fin de nuit, j’ai relié les salles par le jeu d’évasion : chaque énigme résolue donne un
-    fragment du mot qui ouvre la dernière porte. J’ai aussi fusionné une partie des pull requests de
-    l’équipe.
-  </p>
-</section>
-<section>
-  <h2>L’IA comme outil de travail</h2>
-  <p>
-    J’ai développé mes salles avec un assistant de programmation IA. Il permettait d’obtenir vite
-    une première version, que je reprenais ensuite : simplifier les textes, guider le visiteur vers
-    la solution, retirer le code inutile et harmoniser le style avec le reste du musée.
-  </p>
-</section>
-<section>
-  <h2>Traces et explications</h2>
-  <div class="evidence-grid">
+<ol class="evolution">
+  <li class="step">
+    <p class="step-date">Décembre 2025<span>Une nuit</span></p>
+    <div>
+      <p class="step-event">Nuit de l’Info 2025</p>
+      <h2>Des pages web et un formulaire qui explose</h2>
+      <div class="step-main">
+        <div>
+          <p>
+            La Nuit de l’Info est un concours national où des équipes d’étudiants développent un
+            projet web en une nuit. Notre site expliquait comment une école peut gagner en autonomie
+            grâce à Linux, aux logiciels libres et au réemploi du matériel.
+          </p>
+          <dl class="step-facts">
+            <div>
+              <dt>Ma part</dt>
+              <dd>
+                La structure HTML des pages du village, leurs arrière-plans, la navigation, et un
+                formulaire de contact volontairement absurde, qui tremble jusqu’à exploser.
+              </dd>
+            </div>
+            <div>
+              <dt>L’IA</dt>
+              <dd>De premiers essais.</dd>
+            </div>
+            <div>
+              <dt>Le résultat</dt>
+              <dd>
+                Un site en ligne, et la troisième place de l’équipe sur 110 au défi de 42 Lyon.
+              </dd>
+            </div>
+          </dl>
+          <p class="project-links">
+            <a class="text-link" href="https://ndi2025.bastienluben.dev/"
+              >{{ i18n[lang].projects.demo }}</a
+            ><a class="text-link" href="https://github.com/BloomyInDev/ndi2025"
+              >{{ i18n[lang].projects.source }}</a
+            >
+          </p>
+        </div>
+        <figure class="project-evidence">
+          <img
+            src="../../assets/projects/musee-temporel/nuit-info-2025.webp"
+            alt="Page d’accueil en pixel art&nbsp;: un village dont chaque bâtiment mène à un thème"
+            width="1344"
+            height="840"
+            loading="lazy"
+          />
+          <figcaption>
+            L’accueil du site&nbsp;: chaque bâtiment du village ouvre un thème.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </li>
+  <li class="step">
+    <p class="step-date">Janvier 2026<span>30 heures</span></p>
+    <div>
+      <p class="step-event">Code Game Jam</p>
+      <h2>L’écran principal d’un jeu vidéo</h2>
+      <div class="step-main">
+        <div>
+          <p>
+            Le jeu est une fête foraine dont les attractions mènent à des mini-jeux, avec Godot.
+            J’ai cherché des idées, lu de la documentation, testé des outils d’IA et beaucoup
+            échangé avec les autres.
+          </p>
+          <dl class="step-facts">
+            <div>
+              <dt>Ma part</dt>
+              <dd>
+                Le parc&nbsp;: j’ai remplacé des rectangles de couleur par un décor et des
+                attractions cliquables. J’ai aussi géré des imports d’images et des fusions de
+                branches.
+              </dd>
+            </div>
+            <div>
+              <dt>L’IA</dt>
+              <dd>Les images du décor et des attractions.</dd>
+            </div>
+            <div>
+              <dt>Le résultat</dt>
+              <dd>Un prototype jouable, avec trois mini-jeux programmés par mes coéquipiers.</dd>
+            </div>
+          </dl>
+          <p class="project-links">
+            <a class="text-link" href="https://github.com/Yota02/FeteDesCleick"
+              >{{ i18n[lang].projects.source }}</a
+            >
+          </p>
+        </div>
+        <figure class="project-evidence">
+          <img
+            src="../../assets/projects/musee-temporel/code-game-jam.webp"
+            alt="Parc en pixel art vu de dessus, avec une scène de concert, un stand de tir aux ballons et un carrousel"
+            width="1344"
+            height="788"
+            loading="lazy"
+          />
+          <figcaption>
+            Le parc, écran principal du jeu. Les images sont générées par IA, et certaines
+            reprennent des personnages existants.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </li>
+  <li class="step step-final">
+    <p class="step-date">Décembre 2026<span>Moins de 20 heures</span></p>
+    <div>
+      <p class="step-event">Nuit de l’Info 2026</p>
+      <h2>Quatre salles de musée et un jeu d’évasion</h2>
+      <p class="lead">
+        Pour la 20e édition, il fallait imaginer un musée des réalisations de l’humanité entre 2006
+        et 2046. À huit, nous avons créé le Musée Temporel&nbsp;: un musée en ligne à visiter salle
+        par salle, dont les énigmes forment un jeu d’évasion.
+      </p>
+      <p class="project-links">
+        <a class="text-link" href="{{ project.demo }}">{{ i18n[lang].projects.demo }}</a
+        ><a class="text-link" href="{{ project.repo }}">{{ i18n[lang].projects.source }}</a>
+      </p>
+    </div>
     <figure class="project-evidence">
       <img
         src="../../assets/projects/musee-temporel/hall-3d.webp"
-        alt="Hall du musée en 3D : un long couloir avec des portes et des tableaux aux murs"
+        alt="Hall du musée en 3D&nbsp;: un long couloir avec des portes et des tableaux aux murs"
         width="1344"
         height="840"
         loading="lazy"
       />
       <figcaption>
-        Le hall en 3D, pièce centrale du musée, réalisé par un membre de l’équipe. Les tableaux
-        cliquables mènent aux salles.
+        Le hall en 3D, réalisé par un membre de l’équipe avec Three.js. Les tableaux cliquables
+        mènent aux salles.
       </figcaption>
     </figure>
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/musee-temporel/fusion-room.webp"
-        alt="Fusion Room : un réacteur miniature entouré d’atomes, une plaque explicative et un panneau de contrôle"
-        width="1344"
-        height="840"
-        loading="lazy"
-      />
-      <figcaption>
-        La Fusion Room. Le visiteur choisit deux atomes et chauffe le plasma à la bonne température.
-        La plaque donne les indices.
-      </figcaption>
-    </figure>
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/musee-temporel/blob-room.webp"
-        alt="Blob Room : un blob jaune dans une grande boîte de Petri, à côté d’un sac de sucre"
-        width="1344"
-        height="840"
-        loading="lazy"
-      />
-      <figcaption>
-        La Blob Room. Le blob se déplace vers le sucre déposé dans la boîte. En haut à droite, les
-        fragments du jeu d’évasion ; à gauche, la mascotte.
-      </figcaption>
-    </figure>
+    <div class="step-columns">
+      <section>
+        <h3>Une nuit, huit personnes</h3>
+        <p>
+          Le dépôt a été ouvert le 3 décembre à 17&nbsp;h&nbsp;13 et la dernière modification date
+          du lendemain à 7&nbsp;h&nbsp;50. Pour avancer en parallèle, nous avons découpé le musée en
+          salles indépendantes&nbsp;: un dossier par salle, une branche par fonctionnalité et des
+          pull requests pour tout réunir.
+        </p>
+      </section>
+      <section>
+        <h3>Mes salles, puis l’ensemble</h3>
+        <p>
+          J’ai réalisé AI Room, Fusion Room, Toaster Room et Blob Room entre 23&nbsp;h et 2&nbsp;h.
+          J’ai ensuite intégré la salle de la voiture à la galerie commune et installé notre
+          mascotte, le chat Chatpristi, sur toutes les pages.
+        </p>
+        <p>
+          En fin de nuit, j’ai relié les salles par le jeu d’évasion&nbsp;: chaque énigme résolue
+          donne un fragment du mot qui ouvre la dernière porte.
+        </p>
+      </section>
+    </div>
+    <dl class="step-facts">
+      <div>
+        <dt>Ma part</dt>
+        <dd>
+          Quatre salles, le jeu d’évasion qui relie le musée et une partie des fusions de pull
+          requests.
+        </dd>
+      </div>
+      <div>
+        <dt>L’IA</dt>
+        <dd>
+          Un assistant de programmation pour obtenir vite une première version. Je reprenais ensuite
+          les textes, les indices, le code inutile et le style.
+        </dd>
+      </div>
+      <div>
+        <dt>Le résultat</dt>
+        <dd>Un musée complet, en ligne au petit matin.</dd>
+      </div>
+    </dl>
+    <div class="step-pair">
+      <figure class="project-evidence">
+        <img
+          src="../../assets/projects/musee-temporel/fusion-room.webp"
+          alt="Fusion Room&nbsp;: un réacteur miniature entouré d’atomes, une plaque explicative et un panneau de contrôle"
+          width="1344"
+          height="840"
+          loading="lazy"
+        />
+        <figcaption>
+          La Fusion Room. Le visiteur choisit deux atomes et chauffe le plasma à la bonne
+          température. La plaque donne les indices.
+        </figcaption>
+      </figure>
+      <figure class="project-evidence">
+        <img
+          src="../../assets/projects/musee-temporel/blob-room.webp"
+          alt="Blob Room&nbsp;: un blob jaune dans une grande boîte de Petri, à côté d’un sac de sucre"
+          width="1344"
+          height="840"
+          loading="lazy"
+        />
+        <figcaption>
+          La Blob Room. Le blob se déplace vers le sucre déposé dans la boîte. En haut à droite, les
+          fragments du jeu d’évasion.
+        </figcaption>
+      </figure>
+    </div>
+  </li>
+</ol>
+<section class="page-section split-section" aria-labelledby="change-title">
+  <h2 id="change-title">De la curiosité au concret</h2>
+  <div>
+    <p>
+      Aux deux premiers événements, la curiosité m’a surtout poussé à essayer&nbsp;: un moteur de
+      jeu, des outils d’IA, les idées des autres. Ma part du résultat restait limitée.
+    </p>
+    <p>
+      Pour le musée, j’ai pris en charge des salles entières, de la première version à leur
+      intégration dans le travail de l’équipe. L’IA n’était plus seulement un essai, mais un outil
+      dont je relisais et corrigeais le résultat.
+    </p>
   </div>
 </section>
