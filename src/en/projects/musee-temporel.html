@@ -1,223 +1,167 @@
 ---
 layout: layouts/project.njk
-wide: true
+top: full
+cover:
+  src: "musee-temporel/hall-3d.webp"
+  width: 1344
+  height: 840
+  alt: "The museum’s 3D hall: a long corridor with doors and paintings on the walls"
+  caption: "The 3D hall, made by one of my teammates with Three.js."
 ---
 
-<ol class="evolution">
-  <li class="step">
-    <p class="step-date">December 2025<span>One night</span></p>
-    <div>
-      <p class="step-event">Nuit de l’Info 2025 (hackathon)</p>
-      <h2>Web pages and an exploding form</h2>
-      <div class="step-main">
-        <div>
-          <p>
-            Nuit de l’Info is a French national competition in which student teams build a web
-            project overnight. Our website explained how a school can become more independent
-            through Linux, free software and reused hardware.
-          </p>
-          <dl class="step-facts">
-            <div>
-              <dt>My part</dt>
-              <dd>
-                The HTML structure of the village pages, their backgrounds, the navigation, and a
-                deliberately absurd contact form that shakes until it explodes.
-              </dd>
-            </div>
-            <div>
-              <dt>AI</dt>
-              <dd>First experiments.</dd>
-            </div>
-            <div>
-              <dt>The result</dt>
-              <dd>
-                A live website, and third place for the team out of 110 in the challenge set by 42
-                Lyon, a coding school.
-              </dd>
-            </div>
-          </dl>
-          <p class="project-links">
-            <a class="text-link" href="https://ndi2025.bastienluben.dev/"
-              >{{ i18n[lang].projects.demo }}</a
-            ><a class="text-link" href="https://github.com/BloomyInDev/ndi2025"
-              >{{ i18n[lang].projects.source }}</a
-            >
-          </p>
-        </div>
-        <figure class="project-evidence">
-          <img
-            src="../../assets/projects/musee-temporel/nuit-info-2025.webp"
-            alt="Pixel-art home page: a village where each building leads to a theme"
-            width="1344"
-            height="840"
-            loading="lazy"
-          />
-          <figcaption>The home page: each building in the village opens a theme.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </li>
-  <li class="step">
-    <p class="step-date">January 2026<span>30 hours</span></p>
-    <div>
-      <p class="step-event">Code Game Jam</p>
-      <h2>The main screen of a video game</h2>
-      <div class="step-main">
-        <div>
-          <p>
-            The game is a funfair whose attractions lead to mini-games, made with Godot. I looked
-            for ideas, read documentation, tried out AI tools and talked a lot with the others.
-          </p>
-          <dl class="step-facts">
-            <div>
-              <dt>My part</dt>
-              <dd>
-                The park: I replaced coloured rectangles with scenery and clickable attractions. I
-                also handled image imports and branch merges.
-              </dd>
-            </div>
-            <div>
-              <dt>AI</dt>
-              <dd>The images of the scenery and attractions.</dd>
-            </div>
-            <div>
-              <dt>The result</dt>
-              <dd>A playable prototype, with three mini-games programmed by my teammates.</dd>
-            </div>
-          </dl>
-          <p class="project-links">
-            <a class="text-link" href="https://github.com/Yota02/FeteDesCleick"
-              >{{ i18n[lang].projects.source }}</a
-            >
-          </p>
-        </div>
-        <figure class="project-evidence">
-          <img
-            src="../../assets/projects/musee-temporel/code-game-jam.webp"
-            alt="Pixel-art park seen from above, with a concert stage, a balloon shooting stand and a carousel"
-            width="1344"
-            height="788"
-            loading="lazy"
-          />
-          <figcaption>
-            The park, the game’s main screen. The images are AI-generated, and some borrow existing
-            characters.
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  </li>
-  <li class="step step-final">
-    <p class="step-date">December 2026<span>Under 20 hours</span></p>
-    <div>
-      <p class="step-event">Nuit de l’Info 2026 (hackathon)</p>
-      <h2>Four museum rooms and an escape game</h2>
-      <p class="lead">
-        For the 20th edition, the brief was a museum of humanity’s achievements between 2006 and
-        2046. The eight of us created Musée Temporel, an online museum to visit room by room, with
-        puzzles that together form an escape game.
-      </p>
-      <p class="project-links">
-        <a class="text-link" href="{{ project.demo }}">{{ i18n[lang].projects.demo }}</a
-        ><a class="text-link" href="{{ project.repo }}">{{ i18n[lang].projects.source }}</a>
-      </p>
-    </div>
+<section class="project-section museum-intro">
+  <p class="lead">
+    The brief: a museum of humanity’s achievements, from 2006 to 2046. In ours, visitors walk
+    through a 3D hall, click a painting to enter a room and solve its puzzle. Each puzzle gives a
+    fragment of the word that opens the final door.
+  </p>
+  <div class="staggered">
     <figure class="project-evidence">
       <img
-        src="../../assets/projects/musee-temporel/hall-3d.webp"
-        alt="The museum’s 3D hall: a long corridor with doors and paintings on the walls"
+        src="../../assets/projects/musee-temporel/fusion-room.webp"
+        alt="Fusion Room: a miniature reactor surrounded by atoms, an information plaque and a control panel"
         width="1344"
         height="840"
         loading="lazy"
       />
       <figcaption>
-        The 3D hall, made by one of my teammates with Three.js. Clickable paintings lead to the
-        rooms.
+        My Fusion Room. Visitors choose two atoms and heat the plasma to the right temperature. The
+        museum is in French.
       </figcaption>
     </figure>
-    <div class="step-columns">
-      <section>
-        <h3>One night, eight people</h3>
-        <p>
-          The repository was opened on 3 December at 5:13&nbsp;pm and the last change was made at
-          7:50 the next morning. To work in parallel, we split the museum into independent rooms:
-          one folder per room, one branch per feature, and pull requests to bring everything
-          together.
-        </p>
-      </section>
-      <section>
-        <h3>My rooms, then the whole museum</h3>
-        <p>
-          I built the AI Room, Fusion Room, Toaster Room and Blob Room between 11&nbsp;pm and
-          2&nbsp;am. I then brought the car room into the shared gallery and added our mascot, a cat
-          named Chatpristi, to every page.
-        </p>
-        <p>
-          Towards the end of the night, I linked the rooms through the escape game: each solved
-          puzzle gives a fragment of the word that opens the final door.
-        </p>
-      </section>
-    </div>
-    <dl class="step-facts">
-      <div>
-        <dt>My part</dt>
-        <dd>
-          Four rooms, the escape game that links the museum and some of the pull request merges.
-        </dd>
-      </div>
-      <div>
-        <dt>AI</dt>
-        <dd>
-          A coding assistant to get a first version quickly. I then reworked the text, the clues,
-          the unused code and the style.
-        </dd>
-      </div>
-      <div>
-        <dt>The result</dt>
-        <dd>A complete museum, online by early morning.</dd>
-      </div>
-    </dl>
-    <div class="step-pair">
-      <figure class="project-evidence">
-        <img
-          src="../../assets/projects/musee-temporel/fusion-room.webp"
-          alt="Fusion Room: a miniature reactor surrounded by atoms, an information plaque and a control panel"
-          width="1344"
-          height="840"
-          loading="lazy"
-        />
-        <figcaption>
-          The Fusion Room. Visitors choose two atoms and heat the plasma to the right temperature.
-          The plaque holds the clues. The museum is in French.
-        </figcaption>
-      </figure>
-      <figure class="project-evidence">
-        <img
-          src="../../assets/projects/musee-temporel/blob-room.webp"
-          alt="Blob Room: a yellow slime mould in a large Petri dish, next to a bag of sugar"
-          width="1344"
-          height="840"
-          loading="lazy"
-        />
-        <figcaption>
-          The Blob Room. The slime mould moves towards the sugar dropped in its dish. The escape
-          game fragments are at the top right.
-        </figcaption>
-      </figure>
-    </div>
-  </li>
-</ol>
-<section class="page-section split-section" aria-labelledby="change-title">
-  <h2 id="change-title">From curiosity to something concrete</h2>
-  <div>
+    <figure class="project-evidence">
+      <img
+        src="../../assets/projects/musee-temporel/blob-room.webp"
+        alt="Blob Room: a yellow slime mould in a large Petri dish, next to a bag of sugar"
+        width="1344"
+        height="840"
+        loading="lazy"
+      />
+      <figcaption>
+        My Blob Room. The slime mould moves towards the sugar dropped in its dish.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section class="project-section split-section">
+  <h2>Four rooms and the thread between them</h2>
+  <div class="prose">
     <p>
-      At the first two events, curiosity mostly led me to try things: a game engine, AI tools, other
-      people’s ideas. My share of the result was still limited.
+      I built the AI Room, Fusion Room, Toaster Room and Blob Room between 11&nbsp;pm and 2&nbsp;am.
+      I then brought the car room into the shared gallery and added our mascot, a cat named
+      Chatpristi, to every page.
     </p>
     <p>
-      For the museum, I took charge of whole rooms, from the first version to fitting them into the
-      team’s work. AI was no longer just an experiment, but a tool whose output I reviewed and
-      corrected.
+      Towards the end of the night, I linked the rooms through the escape game and merged some of
+      the team’s pull requests.
     </p>
   </div>
+</section>
+<section class="project-section">
+  <h2>First a world, then the code</h2>
+  <div class="pillars">
+    <div>
+      <h3>Talking before coding</h3>
+      <p>
+        The night began at 4:30&nbsp;pm. We only started coding at around 9:30&nbsp;pm. Before that,
+        the eight of us looked for ideas, to imagine a world and know what we wanted to build.
+      </p>
+    </div>
+    <div>
+      <h3>Working in parallel</h3>
+      <p>
+        That shared vision let us split the museum into independent rooms: one folder per room, one
+        branch per feature, and pull requests to bring everything together.
+      </p>
+    </div>
+    <div>
+      <h3>Building with AI</h3>
+      <p>
+        I developed my rooms with a coding assistant. It quickly gave me a first version. I then
+        reworked the text, the clues and the style, and removed unused code.
+      </p>
+    </div>
+  </div>
+  <figure class="press">
+    <blockquote><p>“It goes beyond academic expectations.”</p></blockquote>
+    <figcaption>
+      Our team, Ctrl Zzz, quoted in
+      <a
+        href="https://www.midilibre.fr/2026/12/07/au-coeur-de-liut-de-montpellier-des-etudiants-ont-troque-leur-sommeil-contre-des-lignes-de-code-pour-la-nuit-de-linfo-13689164.php"
+        hreflang="fr"
+        >a report by Midi Libre</a
+      >, a regional newspaper, on 7 December 2026 (translated from French).
+    </figcaption>
+  </figure>
+</section>
+<section class="project-section">
+  <h2>What I had to try first</h2>
+  <p class="section-intro">
+    A year earlier, I could not have built these rooms. Two other time-limited challenges prepared
+    me for them.
+  </p>
+  <ol>
+    <li class="step">
+      <div>
+        <p class="step-date">January 2026, 30 hours</p>
+        <h3>Code Game Jam: looking for ideas</h3>
+        <p>
+          A funfair whose attractions lead to mini-games, made with Godot. I looked for ideas, read
+          documentation, talked with the others and put together the main screen. The three
+          mini-games are my teammates’ work.
+        </p>
+        <p>
+          <strong>What I kept from it:</strong> discussing ideas as a team, and seeing what AI can
+          produce.
+        </p>
+        <p class="project-links">
+          <a class="text-link" href="https://github.com/Yota02/FeteDesCleick"
+            >{{ i18n[lang].projects.source }}</a
+          >
+        </p>
+      </div>
+      <figure class="project-evidence">
+        <img
+          src="../../assets/projects/musee-temporel/code-game-jam.webp"
+          alt="Pixel-art park seen from above, with a concert stage, a balloon shooting stand and a carousel"
+          width="1344"
+          height="788"
+          loading="lazy"
+        />
+        <figcaption>
+          The park in the game. The images are AI-generated, and some borrow existing characters.
+        </figcaption>
+      </figure>
+    </li>
+    <li class="step">
+      <div>
+        <p class="step-date">December 2025, one night</p>
+        <h3>Nuit de l’Info 2025: lacking technique</h3>
+        <p>
+          A website about responsible technology in schools. I wrote the structure of the pages,
+          worked on their backgrounds and created an absurd contact form that shakes until it
+          explodes. The team placed third out of 110 in the challenge set by 42 Lyon, a coding
+          school.
+        </p>
+        <p><strong>What was missing:</strong> the technical skills to go further.</p>
+        <p class="project-links">
+          <a class="text-link" href="https://ndi2025.bastienluben.dev/"
+            >{{ i18n[lang].projects.demo }}</a
+          ><a class="text-link" href="https://github.com/BloomyInDev/ndi2025"
+            >{{ i18n[lang].projects.source }}</a
+          >
+        </p>
+      </div>
+      <figure class="project-evidence">
+        <img
+          src="../../assets/projects/musee-temporel/nuit-info-2025.webp"
+          alt="Pixel-art home page: a village where each building leads to a theme"
+          width="1344"
+          height="840"
+          loading="lazy"
+        />
+        <figcaption>The home page: each building in the village opens a theme.</figcaption>
+      </figure>
+    </li>
+  </ol>
 </section>

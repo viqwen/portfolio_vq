@@ -3,11 +3,20 @@ layout: layouts/base.njk
 ---
 {%- set t = i18n[lang] -%}
 <a class="back-link" href="../projects.html">← {{ t.projects.back }}</a>
-<header class="page-heading">
-  <p class="kicker">{{ project.kind }}</p>
-  <h1>{{ project.title }}</h1>
-  <p class="page-intro">{{ project.summary }}</p>
-</header>
+{#- `top` (full, side or center) and `cover` come from the page: each project opens its own way. #}
+<div class="project-top{% if top %} top-{{ top }}{% endif %}">
+  <header class="page-heading">
+    <p class="kicker">{{ project.kind }}</p>
+    <h1>{{ project.title }}</h1>
+    <p class="page-intro">{{ project.summary }}</p>
+  </header>
+  {%- if cover %}
+  <figure class="project-evidence cover">
+    <img src="{{ root }}assets/projects/{{ cover.src }}" alt="{{ cover.alt }}" width="{{ cover.width }}" height="{{ cover.height }}">
+    <figcaption>{{ cover.caption }}</figcaption>
+  </figure>
+  {%- endif %}
+</div>
 <ul class="project-facts">
   {%- for fact in project.facts %}
   <li>{{ fact }}</li>
@@ -17,8 +26,7 @@ layout: layouts/base.njk
   {%- endif %}
 </ul>
 <p class="project-stack"><span class="label">{{ t.projects.stackLabel }}</span> {{ project.stack | join(", ") }}</p>
-{#- A wide page places its own links next to the text they belong to. #}
-{%- if not wide and (project.demo or project.repo) %}
+{%- if project.demo or project.repo %}
 <p class="project-links">
   {%- if project.demo %}
   <a class="text-link" href="{{ project.demo }}">{{ t.projects.demo }}</a>
@@ -28,13 +36,7 @@ layout: layouts/base.njk
   {%- endif %}
 </p>
 {%- endif %}
-{%- if wide %}
 {{ content | trim | safe }}
-{%- else %}
-<div class="prose case-study">
-  {{ content | trim | safe }}
-</div>
-{%- endif %}
 <a class="next-project" href="{{ nextProject.slug }}.html">
   <span>{{ t.projects.next }}</span>
   <strong>{{ nextProject.title }}</strong>

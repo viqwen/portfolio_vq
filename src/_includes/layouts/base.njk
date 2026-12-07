@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="{{ root }}assets/css/style.css">
     <script defer src="{{ root }}assets/js/main.js"></script>
   </head>
-  <body>
+  <body{% if project %} data-project="{{ project.slug }}"{% endif %}>
     <a class="skip-link" href="#main">{{ t.skipLink }}</a>
     <header class="site-header">
       <a class="brand" href="{{ root }}{{ lang }}/index.html">{{ site.author }}</a>

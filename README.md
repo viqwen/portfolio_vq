@@ -62,7 +62,7 @@ l’adresse complète du site.
 
 Projets principaux, dans l’ordre d’affichage :
 
-1. `musee-temporel` : « Vers le Musée Temporel », une page qui raconte la Nuit de l’Info 2025 (troisième place sur 110 équipes au défi de 42 Lyon), la Code Game Jam de janvier 2026 et la Nuit de l’Info 2026. Elle utilise `wide: true` pour sa mise en page en étapes.
+1. `musee-temporel` : Nuit de l’Info 2026, musée virtuel réalisé par une équipe de huit en moins de 20 h. La page remonte ensuite à la Code Game Jam de janvier 2026 et à la Nuit de l’Info 2025 (troisième place sur 110 équipes au défi de 42 Lyon).
 2. `dominion` : jeu de cartes en Java, projet en binôme à partir d’un squelette fourni.
 3. `alumni-scrum` : SAÉ alumni créée à partir de zéro, PHP, MVC, Docker et Scrum ; projet en cours.
 4. `controverse-ia` : SAÉ 1.06, recherche documentaire puis site en HTML/CSS.
@@ -77,30 +77,30 @@ Blackjack figure dans « Autre projet » sur la page Réalisations. Le BIP à Ta
 Les pages ne contiennent aucun emplacement vide. Il reste à documenter, quand la matière existe : les
 difficultés réellement résolues sur les autres projets.
 
-### Ajouter les preuves commentées
+### Composer une page projet
 
-Chaque page projet se termine par une section d’images commentées. Pour en ajouter une, déposer l’image
-dans `assets/projects/<projet>/`, en WebP de 1344 px de large au maximum, puis ajouter une `figure` dans
-les deux langues :
+L’en-tête et le lien vers le projet suivant viennent du gabarit. Le reste est propre à chaque page, avec sa
+mise en page dans `style.css`. Deux réglages en tête de fichier changent l’ouverture :
+
+- `top` : `full` (grande image derrière le titre), `side` (image à côté du titre) ou `center` (titre centré).
+- `cover` : l’image d’ouverture (`src`, `width`, `height`, `alt`, `caption`), pour `full` et `side`.
+
+La teinte du fond se règle avec `--tint`, au début de `style.css`, pour chaque `data-project`.
+
+Pour ajouter une image, la déposer dans `assets/projects/<projet>/`, en WebP de 1344 px de large au
+maximum, puis ajouter une `figure` dans les deux langues :
 
 ```html
-<section>
-  <h2>Traces et explications</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/alumni-scrum/formulaire.webp"
-        alt="Section Formation du formulaire de candidature"
-        width="1070"
-        height="545"
-        loading="lazy"
-      />
-      <figcaption>
-        Expliquer ce que la trace montre, le choix technique et la contribution personnelle.
-      </figcaption>
-    </figure>
-  </div>
-</section>
+<figure class="project-evidence">
+  <img
+    src="../../assets/projects/alumni-scrum/formulaire.webp"
+    alt="Section Formation du formulaire de candidature"
+    width="1070"
+    height="545"
+    loading="lazy"
+  />
+  <figcaption>Expliquer ce que l’image montre et la contribution personnelle.</figcaption>
+</figure>
 ```
 
 Adapter l’alternative, les dimensions et le commentaire à chaque image. Ne montrer aucune donnée
@@ -147,6 +147,8 @@ renseigner `showCv: false` dans `src/_data/site.js`.
   dans `assets/fonts/` (licence SIL OFL, fichiers de licence fournis).
 - Texte courant à 18 px, aucun texte sous 15 px sur ordinateur.
 - Couleurs dans `:root` (`style.css`) ; contrastes du texte supérieurs à 4,5:1.
+- Mouvement léger : les images apparaissent au défilement, en CSS seul. Rien ne bouge si le visiteur a
+  demandé moins d’animations.
 - Sur mobile, le menu se replie derrière un bouton « Menu » (Échap le referme). Sans JavaScript, le
   menu reste affiché.
 

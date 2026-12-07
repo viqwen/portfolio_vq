@@ -1,50 +1,61 @@
 ---
 layout: layouts/project.njk
+top: side
+cover:
+  src: "dominion/partie.webp"
+  width: 1110
+  height: 734
+  alt: "Partie de Dominion à deux joueurs : cartes disponibles à l’achat, main du joueur et journal des tours"
+  caption: "Une partie à deux joueurs, au cinquième tour. Illustrations des cartes : © Rio Grande Games."
 ---
 
-<section>
-  <h2>Le contexte</h2>
-  <p>
-    Dominion est un jeu de société où chaque joueur construit son paquet de cartes au fil de la
-    partie. Ce projet universitaire en binôme consistait à programmer en Java le jeu et son
-    extension Seaside, à partir d’un squelette de classes fourni.
-  </p>
-</section>
-<section>
-  <h2>Notre travail</h2>
-  <p>
-    Nous devions compléter les classes du squelette et choisir la structure d’héritage des cartes.
-    Le jeu compte 42 cartes : 7 cartes de base et 35 cartes de l’extension.
-  </p>
-</section>
-<section>
-  <h2>La conception</h2>
-  <p>
+<section class="project-section">
+  <h2>Une même base, trois façons de se distinguer</h2>
+  <p class="section-intro">
     Toutes les cartes héritent d’une même classe abstraite, qui gère leur nom, leur coût et leurs
-    déplacements. Chaque carte ne redéfinit que ce qui la distingue : son effet immédiat, son effet
-    au tour suivant ou sa réaction au jeu d’un adversaire.
+    déplacements. Chaque carte ne redéfinit que ce qui la rend différente.
   </p>
-  <p>
-    Les catégories, comme action, attaque ou durée, sont des valeurs et non des sous-classes. Une
-    carte peut ainsi en avoir plusieurs. Des tests JUnit vérifient les règles des cartes, et le
-    travail à deux passait par des branches et des merge requests sur GitLab.
-  </p>
+  <ul class="rule-cards">
+    <li>
+      <h3>Effet immédiat</h3>
+      <p>Ce qui se passe quand on joue la carte.</p>
+    </li>
+    <li>
+      <h3>Effet au tour suivant</h3>
+      <p>Ce que la carte déclenche un tour plus tard.</p>
+    </li>
+    <li>
+      <h3>Réaction</h3>
+      <p>Sa réponse au jeu d’un adversaire.</p>
+    </li>
+  </ul>
 </section>
-<section>
-  <h2>Traces et explications</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/dominion/partie.webp"
-        alt="Partie de Dominion à deux joueurs : cartes disponibles à l’achat, main du joueur et journal des tours"
-        width="1110"
-        height="734"
-        loading="lazy"
-      />
-      <figcaption>
-        Une partie à deux joueurs, au cinquième tour, affichée dans le navigateur. Illustrations des
-        cartes : © Rio Grande Games.
-      </figcaption>
-    </figure>
+<section class="project-section count-section">
+  <p class="big-count"><strong>42</strong> cartes&nbsp;: 7 de base et 35 de l’extension Seaside</p>
+  <div class="prose">
+    <p>
+      Dominion est un jeu de société où chaque joueur construit son paquet de cartes au fil de la
+      partie. Ce projet universitaire en binôme consistait à programmer le jeu en Java, à partir
+      d’un squelette de classes fourni.
+    </p>
+    <p>Nous devions compléter ces classes et choisir la structure d’héritage des cartes.</p>
+  </div>
+</section>
+<section class="project-section split-section">
+  <h2>Plusieurs catégories par carte</h2>
+  <div class="prose">
+    <p>
+      Les catégories, comme action, attaque ou durée, sont des valeurs et non des sous-classes. Une
+      carte peut ainsi en avoir plusieurs.
+    </p>
+  </div>
+</section>
+<section class="project-section split-section">
+  <h2>Tester les règles, travailler à deux</h2>
+  <div class="prose">
+    <p>
+      Des tests JUnit vérifient les règles des cartes. Le travail à deux passait par des branches et
+      des merge requests sur GitLab.
+    </p>
   </div>
 </section>

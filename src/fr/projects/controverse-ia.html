@@ -1,58 +1,24 @@
 ---
 layout: layouts/project.njk
+top: center
 ---
 
-<section>
-  <h2>Le contexte</h2>
-  <p>
-    Dans le cadre de la SAÉ 1.06, notre équipe de quatre étudiants a travaillé sur une question :
-    faut-il autoriser les systèmes d’intelligence artificielle à produire du contenu sans
-    supervision humaine ? Le projet s’est fait en deux temps, la recherche documentaire puis la
-    création du site.
-  </p>
-</section>
-<section>
-  <h2>D’abord, la recherche</h2>
-  <p>
-    Nous avons commencé par chercher et sélectionner des documents : articles scientifiques, étude
-    de l’UNESCO, presse. Six sources ont été retenues et résumées dans une bibliographie commentée.
-  </p>
-  <p>
-    Ces lectures ont servi à construire une analyse PESTEL, qui examine le sujet sous six angles, du
-    politique au légal, et une frise de 11 étapes, de 1950 à 2025.
-  </p>
-</section>
-<section>
-  <h2>Ensuite, le site</h2>
-  <p>
-    Le site met en forme le résultat de cette recherche. L’interface repose sur HTML et CSS sans
-    JavaScript : carrousel PESTEL à six volets, frise chronologique adaptative et navigation mobile.
-    Des feuilles de style modulaires, des variables CSS partagées et une typographie fluide
-    structurent l’interface. Le balisage sémantique, le focus clavier visible, le lien d’évitement
-    et la réduction des animations font partie du travail réalisé.
-  </p>
-</section>
-<section>
-  <h2>Les apprentissages</h2>
-  <p>
-    Mon rôle concernait l’identité visuelle et l’intégration technique : README, arborescence,
-    navigation active, liens de bibliographie et intégration du formulaire de contact. Le projet
-    associait composants interactifs CSS, adaptation aux écrans et accessibilité.
-  </p>
-</section>
-<section>
-  <h2>Traces et explications</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/controverse-ia/accueil.webp"
-        alt="Page d’accueil du site, avec la question de la controverse en très grands caractères"
-        width="1344"
-        height="840"
-        loading="lazy"
-      />
-      <figcaption>La page d’accueil pose directement la question étudiée.</figcaption>
-    </figure>
+<p class="big-question">
+  Faut-il autoriser les systèmes d’intelligence artificielle à produire du contenu sans supervision
+  humaine&nbsp;?
+</p>
+<div class="two-stages">
+  <section>
+    <h2>D’abord, la recherche</h2>
+    <p>
+      Nous avons commencé par chercher et sélectionner des documents&nbsp;: articles scientifiques,
+      étude de l’UNESCO, presse. Six sources ont été retenues et résumées dans une bibliographie
+      commentée.
+    </p>
+    <p>
+      Ces lectures ont servi à construire une analyse PESTEL, qui examine le sujet sous six angles,
+      du politique au légal, et une frise de 11 étapes, de 1950 à 2025.
+    </p>
     <figure class="project-evidence">
       <img
         src="../../assets/projects/controverse-ia/bibliographie.webp"
@@ -61,11 +27,19 @@ layout: layouts/project.njk
         height="840"
         loading="lazy"
       />
-      <figcaption>
-        La bibliographie commentée, issue de la recherche documentaire. J’ai intégré les liens vers
-        les sources.
-      </figcaption>
+      <figcaption>La bibliographie commentée. J’ai intégré les liens vers les sources.</figcaption>
     </figure>
+  </section>
+  <section>
+    <h2>Ensuite, le site</h2>
+    <p>
+      Le site met en forme cette recherche en HTML et CSS, sans JavaScript&nbsp;: carrousel PESTEL à
+      six volets, frise chronologique adaptative et navigation mobile.
+    </p>
+    <p>
+      Le balisage sémantique, le focus clavier visible, le lien d’évitement et la réduction des
+      animations font partie du travail réalisé.
+    </p>
     <figure class="project-evidence">
       <img
         src="../../assets/projects/controverse-ia/frise.webp"
@@ -74,9 +48,27 @@ layout: layouts/project.njk
         height="840"
         loading="lazy"
       />
-      <figcaption>
-        La frise chronologique de la controverse, réalisée en HTML et CSS, sans JavaScript.
-      </figcaption>
+      <figcaption>La frise chronologique de la controverse.</figcaption>
     </figure>
+  </section>
+</div>
+<section class="project-section role-section">
+  <div class="prose">
+    <h2>Mon rôle</h2>
+    <p>
+      Dans cette équipe de quatre, je me suis occupé de l’identité visuelle et de l’intégration
+      technique&nbsp;: README, arborescence, navigation active, liens de bibliographie et formulaire
+      de contact.
+    </p>
   </div>
+  <figure class="project-evidence">
+    <img
+      src="../../assets/projects/controverse-ia/accueil.webp"
+      alt="Page d’accueil du site, avec la question de la controverse en très grands caractères"
+      width="1344"
+      height="840"
+      loading="lazy"
+    />
+    <figcaption>La page d’accueil pose directement la question étudiée.</figcaption>
+  </figure>
 </section>

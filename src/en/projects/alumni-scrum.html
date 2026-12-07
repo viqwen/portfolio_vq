@@ -2,78 +2,101 @@
 layout: layouts/project.njk
 ---
 
-<section>
-  <h2>The context</h2>
-  <p>
-    This university project, running since the start of the semester, is to build a web application
-    entirely from scratch: no PHP framework and no starter code. Graduates apply to join the
-    platform and university departments review their applications. Later, it will also be used to
-    organise alumni events.
-  </p>
+<section class="project-section">
+  <h2>Where the project stands in December 2026</h2>
+  <div class="board">
+    <div>
+      <h3>Done</h3>
+      <ul>
+        <li>Applications</li>
+        <li>Login</li>
+        <li>Application review</li>
+        <li>Filterable directory</li>
+      </ul>
+    </div>
+    <div>
+      <h3>In progress</h3>
+      <ul>
+        <li>Duplicate detection, my current task</li>
+      </ul>
+    </div>
+    <div>
+      <h3>To come</h3>
+      <ul>
+        <li>Alumni events</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section>
-  <h2>A project run with Scrum</h2>
-  <p>
-    The process matters as much as the code. Our team of six works in two-week sprints: we estimate
-    tasks with planning poker, track them on Trello and measure the remaining work with burndown and
-    burnup charts. Every feature goes through a branch and a merge request.
-  </p>
-  <p>
-    The application follows an MVC architecture, which separates data, logic and presentation.
-    Docker gives the whole team the same development environment.
-  </p>
+<section class="project-section split-section">
+  <h2>Starting from scratch</h2>
+  <div class="prose">
+    <p>
+      This university project is to build a web application with no PHP framework and no starter
+      code. Graduates apply to join the platform and university departments review their
+      applications. Later, it will also be used to organise events.
+    </p>
+    <p>
+      The application follows an MVC architecture, which separates data, logic and presentation.
+      Docker gives the whole team the same development environment.
+    </p>
+  </div>
 </section>
-<section>
+<section class="project-section split-section">
+  <h2>Moving forward with Scrum</h2>
+  <div class="prose">
+    <p>
+      The process matters as much as the code. Our team of six works in two-week sprints: we
+      estimate tasks with planning poker, track them on Trello and measure the remaining work with
+      burndown and burnup charts.
+    </p>
+  </div>
+</section>
+<section class="project-section split-section">
   <h2>My contribution</h2>
-  <p>
-    I was Scrum Master for the first two-week sprint. I set up the burndown and burnup charts used
-    to track progress, and we estimated tasks with planning poker.
-  </p>
-  <p>
-    On the code side, I developed the list of pending applications, from the SQL query to the view,
-    then the email service. I also write PHPUnit unit tests to check my branches before submitting
-    them to the team.
-  </p>
+  <div class="prose">
+    <p>
+      I was Scrum Master for the first two-week sprint. I set up the burndown and burnup charts used
+      to track progress.
+    </p>
+    <p>
+      On the code side, I developed the list of pending applications, from the SQL query to the
+      view, then the email service. I also write PHPUnit unit tests to check my branches before
+      submitting them to the team.
+    </p>
+  </div>
 </section>
-<section>
-  <h2>Spotting duplicates</h2>
-  <p>
-    I am currently working on duplicate detection: the same person may apply twice or already have a
-    profile. The function compares the email address, the student number, or the combination of
-    first name, last name and date of birth, and reports why two profiles look alike.
-  </p>
-  <p>
-    Comparing the raw text was not enough: “Élodie” and “elodie” are the same person. Names are
-    therefore compared without accents, capitals or hyphens. An application also had to be prevented
-    from being flagged as its own duplicate.
-  </p>
+<section class="project-section duplicate-section">
+  <div class="prose">
+    <h2>Spotting duplicates</h2>
+    <p>
+      The same person may apply twice or already have a profile. The function compares the email
+      address, the student number, or the combination of first name, last name and date of birth,
+      and reports why two profiles look alike.
+    </p>
+    <p>An application also had to be prevented from being flagged as its own duplicate.</p>
+  </div>
+  <div class="same-name">
+    <p><span>Élodie</span><span>elodie</span></p>
+    <p>The same first name: names are compared without accents, capitals or hyphens.</p>
+  </div>
 </section>
-<section>
-  <h2>What I’m learning</h2>
-  <p>
-    Coordinating contributions through merge requests has been a challenge. The project is an
-    opportunity to practise structured PHP development and agile teamwork.
-  </p>
-  <p class="note">
-    As of December 2026, applications, login, application review and the filterable directory have
-    been developed. Duplicate detection is in progress and events are not yet available.
-  </p>
-</section>
-<section>
-  <h2>A closer look</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/alumni-scrum/formulaire.webp"
-        alt="Education section of the form: department, degree, track, graduation year and student number"
-        width="1070"
-        height="545"
-        loading="lazy"
-      />
-      <figcaption>
-        The education section of the application form, as of December 2026. The project is still in
-        progress.
-      </figcaption>
-    </figure>
+<section class="project-section form-section">
+  <figure class="project-evidence">
+    <img
+      src="../../assets/projects/alumni-scrum/formulaire.webp"
+      alt="Education section of the form: department, degree, track, graduation year and student number"
+      width="1070"
+      height="545"
+      loading="lazy"
+    />
+    <figcaption>The education section of the application form, as of December 2026.</figcaption>
+  </figure>
+  <div class="prose">
+    <h2>Developing as a team</h2>
+    <p>
+      Every feature goes through a branch and a merge request. Bringing together the work of six
+      people is a real challenge of the project.
+    </p>
   </div>
 </section>

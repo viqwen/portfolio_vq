@@ -1,59 +1,22 @@
 ---
 layout: layouts/project.njk
+top: center
 ---
 
-<section>
-  <h2>The context</h2>
-  <p>
-    For a university project, our team of four worked on one question: should artificial
-    intelligence systems be allowed to produce content without human supervision? The project had
-    two stages, first the research, then the website.
-  </p>
-</section>
-<section>
-  <h2>First, the research</h2>
-  <p>
-    We began by finding and selecting documents: scientific articles, a UNESCO study and press
-    coverage. Six sources were kept and summarised in an annotated bibliography.
-  </p>
-  <p>
-    This reading fed into a PESTEL analysis, which looks at the subject from six angles, from
-    political to legal, and a timeline of 11 steps from 1950 to 2025.
-  </p>
-</section>
-<section>
-  <h2>Then, the website</h2>
-  <p>
-    The website presents the results of this research. The interface used HTML and CSS without
-    JavaScript: a six-part carousel (political, economic, social, technological, environmental and
-    legal analysis), a responsive timeline and mobile navigation. Modular stylesheets, shared CSS
-    variables and fluid typography helped organise the interface. Semantic HTML, visible keyboard
-    focus, a skip link and reduced-motion support were part of the implementation.
-  </p>
-</section>
-<section>
-  <h2>What I learned</h2>
-  <p>
-    My role covered visual identity and technical integration, including the README, file
-    organisation, active navigation, bibliography links and contact form integration. The project
-    involved balancing interactive CSS components with responsive design and accessibility.
-  </p>
-</section>
-<section>
-  <h2>A closer look</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/controverse-ia/accueil.webp"
-        alt="Home page of the website, showing the question in very large type"
-        width="1344"
-        height="840"
-        loading="lazy"
-      />
-      <figcaption>
-        The home page goes straight to the question we studied. The site is in French.
-      </figcaption>
-    </figure>
+<p class="big-question">
+  Should artificial intelligence systems be allowed to produce content without human supervision?
+</p>
+<div class="two-stages">
+  <section>
+    <h2>First, the research</h2>
+    <p>
+      We began by finding and selecting documents: scientific articles, a UNESCO study and press
+      coverage. Six sources were kept and summarised in an annotated bibliography.
+    </p>
+    <p>
+      This reading fed into a PESTEL analysis, which looks at the subject from six angles, from
+      political to legal, and a timeline of 11 steps from 1950 to 2025.
+    </p>
     <figure class="project-evidence">
       <img
         src="../../assets/projects/controverse-ia/bibliographie.webp"
@@ -62,10 +25,19 @@ layout: layouts/project.njk
         height="840"
         loading="lazy"
       />
-      <figcaption>
-        The annotated bibliography, drawn from our research. I added the links to the sources.
-      </figcaption>
+      <figcaption>The annotated bibliography. I added the links to the sources.</figcaption>
     </figure>
+  </section>
+  <section>
+    <h2>Then, the website</h2>
+    <p>
+      The website presents this research in HTML and CSS, without JavaScript: a six-part PESTEL
+      carousel, a responsive timeline and mobile navigation.
+    </p>
+    <p>
+      Semantic HTML, visible keyboard focus, a skip link and reduced-motion support were part of the
+      work.
+    </p>
     <figure class="project-evidence">
       <img
         src="../../assets/projects/controverse-ia/frise.webp"
@@ -74,9 +46,28 @@ layout: layouts/project.njk
         height="840"
         loading="lazy"
       />
-      <figcaption>
-        The timeline of the controversy, built with HTML and CSS, without JavaScript.
-      </figcaption>
+      <figcaption>The timeline of the controversy.</figcaption>
     </figure>
+  </section>
+</div>
+<section class="project-section role-section">
+  <div class="prose">
+    <h2>My role</h2>
+    <p>
+      In this team of four, I was in charge of visual identity and technical integration: README,
+      file organisation, active navigation, bibliography links and contact form.
+    </p>
   </div>
+  <figure class="project-evidence">
+    <img
+      src="../../assets/projects/controverse-ia/accueil.webp"
+      alt="Home page of the website, showing the question in very large type"
+      width="1344"
+      height="840"
+      loading="lazy"
+    />
+    <figcaption>
+      The home page goes straight to the question we studied. The site is in French.
+    </figcaption>
+  </figure>
 </section>

@@ -2,82 +2,105 @@
 layout: layouts/project.njk
 ---
 
-<section>
-  <h2>Le contexte</h2>
-  <p>
-    Cette SAÉ, menée depuis le début du semestre, consiste à créer une application web entièrement à
-    partir de zéro : ni framework PHP, ni code de départ. Elle est destinée aux anciens étudiants et
-    aux départements de l’IUT. Les diplômés déposent une candidature, que les départements
-    examinent. À terme, la plateforme servira aussi à organiser des événements réunissant les
-    alumni.
-  </p>
+<section class="project-section">
+  <h2>Où en est le projet en décembre 2026</h2>
+  <div class="board">
+    <div>
+      <h3>Fait</h3>
+      <ul>
+        <li>Candidature</li>
+        <li>Connexion</li>
+        <li>Examen des demandes</li>
+        <li>Annuaire filtrable</li>
+      </ul>
+    </div>
+    <div>
+      <h3>En cours</h3>
+      <ul>
+        <li>Détection des doublons, ma tâche actuelle</li>
+      </ul>
+    </div>
+    <div>
+      <h3>À venir</h3>
+      <ul>
+        <li>Événements pour les alumni</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section>
-  <h2>Un projet mené en Scrum</h2>
-  <p>
-    Le processus compte autant que le code. Notre équipe de six avance par sprints de deux semaines
-    : nous estimons les tâches en planning poker, suivons leur avancement sur Trello et mesurons le
-    travail restant avec des burndown et burnup charts. Chaque fonctionnalité passe par une branche
-    et une merge request.
-  </p>
-  <p>
-    L’application suit une architecture MVC, qui sépare les données, les traitements et l’affichage.
-    Docker fournit le même environnement de développement à toute l’équipe.
-  </p>
+<section class="project-section split-section">
+  <h2>Partir de zéro</h2>
+  <div class="prose">
+    <p>
+      Cette SAÉ consiste à créer une application web sans framework PHP ni code de départ. Les
+      diplômés de l’IUT déposent une candidature, que les départements examinent. À terme, la
+      plateforme servira aussi à organiser des événements.
+    </p>
+    <p>
+      L’application suit une architecture MVC, qui sépare les données, les traitements et
+      l’affichage. Docker fournit le même environnement de développement à toute l’équipe.
+    </p>
+  </div>
 </section>
-<section>
+<section class="project-section split-section">
+  <h2>Avancer en Scrum</h2>
+  <div class="prose">
+    <p>
+      Le processus compte autant que le code. Notre équipe de six avance par sprints de deux
+      semaines&nbsp;: nous estimons les tâches en planning poker, suivons leur avancement sur Trello
+      et mesurons le travail restant avec des burndown et burnup charts.
+    </p>
+  </div>
+</section>
+<section class="project-section split-section">
   <h2>Ma contribution</h2>
-  <p>
-    J’ai été Scrum Master pendant le premier sprint, soit deux semaines. J’ai mis en place les
-    graphiques de suivi, burndown et burnup, et nous avons estimé les tâches en planning poker.
-  </p>
-  <p>
-    Côté code, j’ai développé la liste des candidatures en attente, de la requête SQL à la vue, puis
-    le service d’envoi des e-mails. J’écris aussi des tests unitaires avec PHPUnit pour vérifier mes
-    branches avant de les proposer à l’équipe.
-  </p>
+  <div class="prose">
+    <p>
+      J’ai été Scrum Master pendant le premier sprint, soit deux semaines. J’ai mis en place les
+      graphiques de suivi, burndown et burnup.
+    </p>
+    <p>
+      Côté code, j’ai développé la liste des candidatures en attente, de la requête SQL à la vue,
+      puis le service d’envoi des e-mails. J’écris aussi des tests unitaires avec PHPUnit pour
+      vérifier mes branches avant de les proposer à l’équipe.
+    </p>
+  </div>
 </section>
-<section>
-  <h2>Repérer les doublons</h2>
-  <p>
-    Je travaille en ce moment sur la détection des doublons : une même personne peut déposer deux
-    candidatures ou avoir déjà un profil. La fonction compare l’adresse e-mail, le numéro étudiant,
-    ou l’ensemble nom, prénom et date de naissance, et indique pourquoi deux profils se ressemblent.
-  </p>
-  <p>
-    Comparer les textes tels quels ne suffisait pas : « Élodie » et « elodie » désignent la même
-    personne. Les noms sont donc comparés sans accents, sans majuscules et sans tirets. Il fallait
-    aussi éviter qu’une candidature soit signalée comme son propre doublon.
-  </p>
+<section class="project-section duplicate-section">
+  <div class="prose">
+    <h2>Repérer les doublons</h2>
+    <p>
+      Une même personne peut déposer deux candidatures ou avoir déjà un profil. La fonction compare
+      l’adresse e-mail, le numéro étudiant, ou l’ensemble nom, prénom et date de naissance, et
+      indique pourquoi deux profils se ressemblent.
+    </p>
+    <p>Il fallait aussi éviter qu’une candidature soit signalée comme son propre doublon.</p>
+  </div>
+  <div class="same-name">
+    <p><span>Élodie</span><span>elodie</span></p>
+    <p>
+      Un même prénom&nbsp;: les noms sont comparés sans accents, sans majuscules et sans tirets.
+    </p>
+  </div>
 </section>
-<section>
-  <h2>Les apprentissages</h2>
-  <p>
-    La coordination du développement à plusieurs, notamment l’intégration par merge requests,
-    constitue une difficulté du projet. Cette SAÉ me permet de pratiquer le développement PHP
-    structuré et une organisation agile collective.
-  </p>
-  <p class="note">
-    En décembre 2026, la candidature, la connexion, l’examen des demandes et l’annuaire filtrable
-    sont développés. La détection des doublons est en cours et les événements ne sont pas encore
-    disponibles.
-  </p>
-</section>
-<section>
-  <h2>Traces et explications</h2>
-  <div class="evidence-grid">
-    <figure class="project-evidence">
-      <img
-        src="../../assets/projects/alumni-scrum/formulaire.webp"
-        alt="Section Formation du formulaire : département, diplôme, parcours, année d’obtention et numéro étudiant"
-        width="1070"
-        height="545"
-        loading="lazy"
-      />
-      <figcaption>
-        La partie « Formation » du formulaire de candidature, dans sa version de décembre 2026. Le
-        projet est encore en cours.
-      </figcaption>
-    </figure>
+<section class="project-section form-section">
+  <figure class="project-evidence">
+    <img
+      src="../../assets/projects/alumni-scrum/formulaire.webp"
+      alt="Section Formation du formulaire : département, diplôme, parcours, année d’obtention et numéro étudiant"
+      width="1070"
+      height="545"
+      loading="lazy"
+    />
+    <figcaption>
+      La partie «&nbsp;Formation&nbsp;» du formulaire de candidature, en décembre 2026.
+    </figcaption>
+  </figure>
+  <div class="prose">
+    <h2>Développer à plusieurs</h2>
+    <p>
+      Chaque fonctionnalité passe par une branche et une merge request. Réunir le travail de six
+      personnes est une vraie difficulté du projet.
+    </p>
   </div>
 </section>

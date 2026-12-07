@@ -6,20 +6,20 @@ export default [
     repo: "https://github.com/Daito998/CtrlZzz-Nuit-de-l-Info-2026",
     demo: "https://webinfo.iutmontp.univ-montp2.fr/~boubekaa/",
     fr: {
-      title: "Vers le Musée Temporel",
-      kind: "Nuit de l’Info et game jam",
+      title: "Musée Temporel",
+      kind: "Nuit de l’Info 2026",
       summary:
-        "En un an et trois défis en temps limité, je suis passé de quelques pages web à quatre salles d’un musée virtuel et à son jeu d’évasion.",
+        "Un musée virtuel et son jeu d’évasion, imaginés puis construits en une nuit par une équipe de huit.",
       stack: ["Travail en équipe", "Git", "IA générative", "JavaScript"],
-      facts: ["2025 et 2026", "Trois événements en équipe"],
+      facts: ["3 et 4 décembre 2026", "8 personnes", "Moins de 20 heures"],
     },
     en: {
-      title: "The road to Musée Temporel",
-      kind: "Hackathons and game jam",
+      title: "Musée Temporel",
+      kind: "Nuit de l’Info 2026 (hackathon)",
       summary:
-        "Three time-limited challenges in one year took me from a few web pages to four rooms of a virtual museum and its escape game.",
+        "A virtual museum with its own escape game, imagined then built overnight by a team of eight.",
       stack: ["Teamwork", "Git", "Generative AI", "JavaScript"],
-      facts: ["2025 and 2026", "Three team events"],
+      facts: ["3 and 4 December 2026", "8 people", "Under 20 hours"],
     },
   },
   {
