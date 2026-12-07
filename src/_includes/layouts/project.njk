@@ -17,6 +17,16 @@ layout: layouts/base.njk
   {%- endif %}
 </ul>
 <p class="project-stack"><span class="label">{{ t.projects.stackLabel }}</span> {{ project.stack | join(" · ") }}</p>
+{%- if project.demo or project.repo %}
+<p class="project-links">
+  {%- if project.demo %}
+  <a class="text-link" href="{{ project.demo }}">{{ t.projects.demo }}</a>
+  {%- endif %}
+  {%- if project.repo %}
+  <a class="text-link" href="{{ project.repo }}">{{ t.projects.source }}</a>
+  {%- endif %}
+</p>
+{%- endif %}
 <div class="prose case-study">
   {{ content | trim | safe }}
 </div>

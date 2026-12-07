@@ -29,6 +29,8 @@ export default {
     projects: {
       inProgress: "En cours",
       stackLabel: "Outils et technologies",
+      demo: "Voir le site en ligne",
+      source: "Voir le code sur GitHub",
       back: "Toutes les réalisations",
       next: "Projet suivant",
     },
@@ -50,7 +52,8 @@ export default {
     switchLabel: "Passer en français",
     cv: { label: "CV (PDF)", file: "cv-vincent-quintin-en.pdf" },
     footer: {
-      summary: "BUT in Computer Science student at IUT Montpellier-Sète.",
+      summary:
+        "Computer science bachelor’s student at IUT Montpellier-Sète, part of the University of Montpellier.",
       internship: "Looking for an 8–10 week internship from mid-June 2027.",
       navLabel: "Site map",
       linksLabel: "Useful links",
@@ -63,6 +66,8 @@ export default {
     projects: {
       inProgress: "In progress",
       stackLabel: "Tools and technologies",
+      demo: "Visit the live site",
+      source: "View the code on GitHub",
       back: "All projects",
       next: "Next project",
     },

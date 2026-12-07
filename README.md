@@ -30,16 +30,16 @@ Lancer `npm run check` avant chaque commit. Le même contrôle s’exécute sur 
 ```text
 src/
   _data/
-    site.js              Nom, liens LinkedIn/GitHub, portrait et CV facultatifs
+    site.js              Nom, liens LinkedIn/GitHub, CV facultatifs
     i18n.js              Libellés d’interface FR/EN (menu, pied de page, boutons…)
-    projects.js          Les quatre projets principaux, en FR et EN
+    projects.js          Les projets principaux, en FR et EN
     eleventyComputed.js  Chemins relatifs, page courante, projet affiché
   _includes/
     layouts/base.njk     <head>, en-tête, pied de page : écrits une seule fois
     layouts/project.njk  En-tête commun des pages projet
     partials/            Liste des projets, bloc de contact
   fr/, en/               Une page par fichier ; projects/ contient les analyses
-  index.html             Page d’entrée (redirige vers la langue mémorisée)
+  index.html             Page d’entrée (langue mémorisée, sinon celle du navigateur)
 assets/
   css/style.css          Styles (couleurs et tailles dans :root)
   js/main.js             Menu mobile, filtres des projets, mémorisation de la langue
@@ -54,54 +54,71 @@ sont relatifs : le site fonctionne dans un sous-dossier GitHub Pages sans domain
 ## Modifier les contenus
 
 - **Texte d’une page** : `src/fr/<page>.html` **et** `src/en/<page>.html`.
-- **Un projet** (titre, type, résumé, technologies, informations) : `src/_data/projects.js`.
+- **Un projet** (titre, type, résumé, technologies, informations, liens) : `src/_data/projects.js`.
   L’accueil, la page Réalisations et l’en-tête de la page projet se mettent à jour ensemble.
 - **Menu, pied de page, libellés** : `src/_data/i18n.js`.
 - **Liens LinkedIn / GitHub** : `src/_data/site.js`.
 
-Projets principaux :
+Projets principaux, dans l’ordre d’affichage :
 
-1. `alumni-scrum` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
-2. `nuit-info` : Nuit de l’Info 2025 et distinction au défi de 42 Lyon.
-3. `code-game-jam` : prototype Godot/C# en 48 h.
-4. `controverse-ia` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
+1. `musee-temporel` : Nuit de l’Info 2026, musée virtuel réalisé par une équipe de neuf en moins de 20 h.
+2. `dominion` : jeu de cartes en Java, projet en binôme à partir d’un squelette fourni.
+3. `nuit-info` : Nuit de l’Info 2025, troisième place sur 110 équipes au défi de 42 Lyon.
+4. `alumni-scrum` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
+5. `code-game-jam` : prototype Godot/GDScript en 48 h, janvier 2026.
+6. `controverse-ia` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
 
-Dominion et Blackjack figurent dans « D’autres explorations » sur la page Réalisations. Le BIP à
-Tallinn est dans le parcours. Pour chaque page projet, compléter la contribution personnelle, les
-difficultés réellement résolues et les traces commentées.
+Deux champs facultatifs, à remplir avec une adresse complète, ajoutent des liens en tête de la page
+projet : `repo` (code source public) et `demo` (site en ligne). Le site du Musée Temporel et celui de
+la Nuit de l’Info 2025 sont hébergés par des coéquipiers : vérifier de temps en temps qu’ils répondent,
+et retirer `demo` sinon.
+
+Blackjack figure dans « Autre projet » sur la page Réalisations. Le BIP à Tallinn est dans le parcours.
+
+Les pages ne contiennent aucun emplacement vide. Il reste à documenter, quand la matière existe : les
+difficultés réellement résolues, la contribution personnelle au projet alumni et une capture de la Code
+Game Jam en cours de partie.
 
 ### Ajouter les preuves commentées
 
-Déposer les images dans `assets/projects/<projet>/`, avec des noms simples, par exemple
-`formulaire-candidature.webp`. Dans les deux pages projet, remplacer un bloc
-`figure.evidence-placeholder` par :
+Chaque page projet se termine par une section d’images commentées. Pour en ajouter une, déposer l’image
+dans `assets/projects/<projet>/`, en WebP de 1344 px de large au maximum, puis ajouter une `figure` dans
+les deux langues :
 
 ```html
-<figure class="project-evidence">
-  <img
-    src="../../assets/projects/alumni-scrum/formulaire-candidature.webp"
-    alt="Formulaire de candidature alumni avec ses champs et sa validation"
-    width="1200"
-    height="800"
-    loading="lazy"
-  />
-  <figcaption>
-    Expliquer ce que la trace montre, le choix technique et la contribution personnelle.
-  </figcaption>
-</figure>
+<section>
+  <h2>Traces et explications</h2>
+  <div class="evidence-grid">
+    <figure class="project-evidence">
+      <img
+        src="../../assets/projects/alumni-scrum/formulaire.webp"
+        alt="Section Formation du formulaire de candidature"
+        width="1070"
+        height="545"
+        loading="lazy"
+      />
+      <figcaption>
+        Expliquer ce que la trace montre, le choix technique et la contribution personnelle.
+      </figcaption>
+    </figure>
+  </div>
+</section>
 ```
 
-Adapter l’alternative et le commentaire à chaque preuve. Une fois les preuves présentes, actualiser
-la phrase d’introduction de la section « Traces et explications » et les mentions « Analyse en
-cours de rédaction » dans `src/_data/projects.js`.
+Adapter l’alternative, les dimensions et le commentaire à chaque image. Ne montrer aucune donnée
+personnelle.
 
-### Ajouter le portrait
+### Remplacer une photo
 
-1. Déposer la photo sous `assets/images/portrait.jpg` (format portrait, 720 × 900 px conseillé).
-2. Dans `src/_data/site.js`, renseigner `portrait: "portrait.jpg"`.
+| Fichier dans `assets/images/` | Page         | Dimensions |
+| ----------------------------- | ------------ | ---------- |
+| `portrait.webp`               | Accueil      | 720 × 720  |
+| `volleyball.webp`             | Présentation | 900 × 1125 |
+| `tallinn.webp`                | Parcours     | 1200 × 674 |
 
-La page Présentation affiche alors la photo à côté du texte. Sans portrait, la page n’affiche aucun
-emplacement vide.
+Garder le même nom et les mêmes dimensions, ou adapter `width` et `height` dans les deux langues. Exporter
+les photos en WebP, sans métadonnées (elles peuvent contenir une position GPS), et avec l’accord du
+photographe et des personnes visibles.
 
 ### Ajouter les CV
 
@@ -147,8 +164,7 @@ Le dossier `_site/` est généré : il n’est pas versionné.
   publiés, les deux PDF.
 - Parcourir au clavier avec Tab, Entrée et Échap ; tester le lien d’évitement.
 - Tester sur mobile à partir de 320 px et sur ordinateur.
-- Confirmer les dates, ajouter les CV à jour et compléter les traces commentées ainsi que les
-  contributions individuelles.
+- Confirmer les dates et ajouter les CV à jour.
 
 ## Contact public
 
@@ -159,3 +175,6 @@ inclus dans les pages ou les scripts ; les CV publiés doivent respecter la mêm
 
 `Info VQ/` (ignoré par Git) contient les documents de travail fournis ; ils ne sont pas utilisés
 par le site et ne doivent pas être publiés sans examen.
+
+`Ressources Portfolio VQ/` (ignoré par Git) contient les photos originales. Seules les copies allégées de
+`assets/` sont publiées.

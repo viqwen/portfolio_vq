@@ -1,0 +1,49 @@
+---
+layout: layouts/project.njk
+---
+
+<section>
+  <h2>The context</h2>
+  <p>
+    Dominion is a board game in which each player builds their own deck of cards as the game goes
+    on. This university project, done in a pair, was to program the game and its Seaside expansion
+    in Java, starting from a skeleton of classes we were given.
+  </p>
+</section>
+<section>
+  <h2>What we built</h2>
+  <p>
+    We had to complete the classes in the skeleton and choose the inheritance structure for the
+    cards. The game has 42 of them: 7 basic cards and 35 from the expansion.
+  </p>
+</section>
+<section>
+  <h2>The design</h2>
+  <p>
+    Every card extends the same abstract class, which handles its name, cost and moves around the
+    table. Each card overrides only what makes it different: its immediate effect, its effect on the
+    next turn, or its reaction to an opponent’s play.
+  </p>
+  <p>
+    Categories such as action, attack or duration are values rather than subclasses, so a card can
+    belong to several. JUnit tests check the card rules, and we worked with branches and merge
+    requests on GitLab.
+  </p>
+</section>
+<section>
+  <h2>A closer look</h2>
+  <div class="evidence-grid">
+    <figure class="project-evidence">
+      <img
+        src="../../assets/projects/dominion/partie.webp"
+        alt="Two-player game of Dominion: cards available to buy, the player’s hand and the turn log"
+        width="1110"
+        height="734"
+        loading="lazy"
+      />
+      <figcaption>
+        A two-player game on its fifth turn, shown in the browser. Card artwork: © Rio Grande Games.
+      </figcaption>
+    </figure>
+  </div>
+</section>

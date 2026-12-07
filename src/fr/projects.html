@@ -6,7 +6,7 @@ contactCta: true
 <header class="page-heading">
   <h1>Réalisations</h1>
   <p class="page-intro">
-    D’autres façons d’explorer le logiciel, de la conception objet aux algorithmes de décision.
+    Des projets menés en équipe, de la programmation objet au développement web.
   </p>
 </header>
 <div class="filters" role="group" aria-label="Parcourir les projets" hidden>
@@ -17,29 +17,20 @@ contactCta: true
 </div>
 <h2 class="sr-only">Mes réalisations</h2>
 {% include "partials/project-list.njk" %}
-<p class="note">
-  <strong>Un portfolio qui évolue.</strong> Certaines analyses sont encore en cours de
-  documentation. Les preuves et les retours personnels manquants sont signalés explicitement.
-</p>
 <section class="page-section" aria-labelledby="other-title">
-  <h2 id="other-title">D’autres explorations</h2>
+  <h2 id="other-title">Autre projet</h2>
   <ul class="project-list other-list">
-    <li class="project-row">
-      <div>
-        <h3 class="project-title">Dominion</h3>
-        <p>
-          Un jeu de cartes modulaire conçu en programmation objet, avec tests unitaires et
-          développement collaboratif par branches et merge requests.
-        </p>
-      </div>
-      <p class="project-stack">Java · JUnit · GitLab</p>
-    </li>
     <li class="project-row">
       <div>
         <h3 class="project-title">Blackjack & IA de décision</h3>
         <p>
           Un moteur de Blackjack modulaire avec décisions fondées sur l’espérance de gain,
           simulations Monte-Carlo et mode sans interface pour comparer les stratégies.
+        </p>
+        <p>
+          <a class="text-link" href="{{ site.github }}/Blackjack"
+            >{{ i18n[lang].projects.source }}</a
+          >
         </p>
       </div>
       <p class="project-stack">Java · Monte-Carlo · POO</p>
