@@ -6,7 +6,7 @@ contactCta: true
 <header class="page-heading">
   <h1>Projects</h1>
   <p class="page-intro">
-    More ways to explore software, from object-oriented design to decision-making algorithms.
+    Projects built as a team, from object-oriented programming to web development.
   </p>
 </header>
 <div class="filters" role="group" aria-label="Browse projects" hidden>
@@ -17,29 +17,20 @@ contactCta: true
 </div>
 <h2 class="sr-only">Selected work</h2>
 {% include "partials/project-list.njk" %}
-<p class="note">
-  <strong>An evolving portfolio.</strong> Some case studies are still being documented. Their
-  missing evidence and personal reflections are explicitly identified.
-</p>
 <section class="page-section" aria-labelledby="other-title">
-  <h2 id="other-title">Other explorations</h2>
+  <h2 id="other-title">Another project</h2>
   <ul class="project-list other-list">
-    <li class="project-row">
-      <div>
-        <h3 class="project-title">Dominion</h3>
-        <p>
-          A modular object-oriented card game project with unit tests and collaborative development
-          through branches and merge requests.
-        </p>
-      </div>
-      <p class="project-stack">Java · JUnit · GitLab</p>
-    </li>
     <li class="project-row">
       <div>
         <h3 class="project-title">Blackjack & decision AI</h3>
         <p>
           A modular Blackjack engine with expected-value decisions, Monte Carlo simulations and a
           headless mode for comparing strategies.
+        </p>
+        <p>
+          <a class="text-link" href="{{ site.github }}/Blackjack"
+            >{{ i18n[lang].projects.source }}</a
+          >
         </p>
       </div>
       <p class="project-stack">Java · Monte Carlo · OOP</p>

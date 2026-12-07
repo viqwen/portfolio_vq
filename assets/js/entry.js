@@ -1,8 +1,9 @@
-/* Only the root entry remembers a language; explicit shared links keep their language. */
+/* The root entry opens the language chosen earlier, otherwise the browser's. Other links keep theirs. */
 (() => {
-  let language = "en";
+  let language = navigator.language.startsWith("fr") ? "fr" : "en";
   try {
-    if (localStorage.getItem("vq-language") === "fr") language = "fr";
+    const saved = localStorage.getItem("vq-language");
+    if (saved === "fr" || saved === "en") language = saved;
   } catch {
     /* Storage is optional. */
   }
