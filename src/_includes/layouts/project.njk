@@ -16,7 +16,7 @@ layout: layouts/base.njk
   <li>{{ t.projects.inProgress }}</li>
   {%- endif %}
 </ul>
-<p class="project-stack"><span class="label">{{ t.projects.stackLabel }}</span> {{ project.stack | join(" · ") }}</p>
+<p class="project-stack"><span class="label">{{ t.projects.stackLabel }}</span> {{ project.stack | join(", ") }}</p>
 {%- if project.demo or project.repo %}
 <p class="project-links">
   {%- if project.demo %}

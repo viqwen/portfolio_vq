@@ -30,7 +30,7 @@ Lancer `npm run check` avant chaque commit. Le même contrôle s’exécute sur 
 ```text
 src/
   _data/
-    site.js              Nom, liens LinkedIn/GitHub, CV facultatifs
+    site.js              Nom, adresse du site, liens LinkedIn/GitHub, CV facultatifs
     i18n.js              Libellés d’interface FR/EN (menu, pied de page, boutons…)
     projects.js          Les projets principaux, en FR et EN
     eleventyComputed.js  Chemins relatifs, page courante, projet affiché
@@ -49,7 +49,8 @@ assets/
 ```
 
 Les adresses publiées restent `fr/about.html`, `fr/projects/nuit-info.html`, etc. Tous les liens
-sont relatifs : le site fonctionne dans un sous-dossier GitHub Pages sans domaine codé en dur.
+sont relatifs : le site fonctionne dans un sous-dossier GitHub Pages. Seul l’aperçu du lien utilise
+l’adresse complète du site.
 
 ## Modifier les contenus
 
@@ -65,7 +66,7 @@ Projets principaux, dans l’ordre d’affichage :
 2. `dominion` : jeu de cartes en Java, projet en binôme à partir d’un squelette fourni.
 3. `nuit-info` : Nuit de l’Info 2025, troisième place sur 110 équipes au défi de 42 Lyon.
 4. `alumni-scrum` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
-5. `code-game-jam` : prototype Godot/GDScript en 48 h, janvier 2026.
+5. `code-game-jam` : prototype Godot/GDScript en 30 h, janvier 2026.
 6. `controverse-ia` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
 
 Deux champs facultatifs, à remplir avec une adresse complète, ajoutent des liens en tête de la page
@@ -119,6 +120,14 @@ personnelle.
 Garder le même nom et les mêmes dimensions, ou adapter `width` et `height` dans les deux langues. Exporter
 les photos en WebP, sans métadonnées (elles peuvent contenir une position GPS), et avec l’accord du
 photographe et des personnes visibles.
+
+### Aperçu du lien partagé
+
+Quand le lien du site est partagé (LinkedIn, messageries), l’aperçu affiche le titre de la page, sa
+description et `assets/images/share.jpg` (1200 × 630). Une page projet utilise son résumé comme
+description.
+
+Si le site change d’adresse, modifier `url` dans `src/_data/site.js`, avec la barre oblique finale.
 
 ### Ajouter les CV
 

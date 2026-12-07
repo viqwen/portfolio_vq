@@ -1,12 +1,20 @@
 {%- set t = i18n[lang] -%}
+{%- set pageTitle = (title or project.title) + ", " + site.author -%}
+{%- set pageDescription = project.summary or t.description -%}
 <!doctype html>
 <html lang="{{ lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="{{ site.themeColor }}">
-    <meta name="description" content="{{ t.description }}">
-    <title>{{ title or project.title }} — {{ site.author }}</title>
+    <meta name="description" content="{{ pageDescription }}">
+    <title>{{ pageTitle }}</title>
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="{{ t.locale }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ pageDescription }}">
+    <meta property="og:url" content="{{ site.url }}{{ page.url | replace("/", "", 1) }}">
+    {% include "partials/share-image.njk" %}
     <link rel="icon" href="{{ root }}assets/images/favicon.svg" type="image/svg+xml">
     <link rel="alternate" hreflang="{{ t.otherLang }}" href="{{ alternateUrl }}">
     <link rel="preload" href="{{ root }}assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>

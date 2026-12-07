@@ -1,6 +1,7 @@
 export default {
   fr: {
     otherLang: "en",
+    locale: "fr_FR",
     description:
       "Moi, c’est Vincent, étudiant en informatique à Montpellier. J’aime résoudre des problèmes, concevoir des applications utiles et apprendre en équipe.",
     skipLink: "Aller au contenu",
@@ -37,6 +38,7 @@ export default {
   },
   en: {
     otherLang: "fr",
+    locale: "en_GB",
     description:
       "I’m Vincent, a computer science student in Montpellier. I enjoy solving problems, building useful applications, and learning alongside a team.",
     skipLink: "Skip to content",
@@ -54,13 +56,13 @@ export default {
     footer: {
       summary:
         "Computer science bachelor’s student at IUT Montpellier-Sète, part of the University of Montpellier.",
-      internship: "Looking for an 8–10 week internship from mid-June 2027.",
+      internship: "Looking for an 8 to 10 week internship from mid-June 2027.",
       navLabel: "Site map",
       linksLabel: "Useful links",
     },
     contactCta: {
       title: "Get in touch",
-      text: "Looking for a software development internship of 8–10 weeks, starting in mid-June 2027.",
+      text: "Looking for a software development internship of 8 to 10 weeks, starting in mid-June 2027.",
       button: "Contact me on LinkedIn",
     },
     projects: {

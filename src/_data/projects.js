@@ -3,7 +3,7 @@
 export default [
   {
     slug: "musee-temporel",
-    categories: ["web", "team"],
+    categories: ["web"],
     repo: "https://github.com/Daito998/CtrlZzz-Nuit-de-l-Info-2026",
     demo: "https://webinfo.iutmontp.univ-montp2.fr/~boubekaa/",
     fr: {
@@ -25,7 +25,7 @@ export default [
   },
   {
     slug: "dominion",
-    categories: ["game", "team"],
+    categories: ["game"],
     repo: "https://github.com/viqwen/Dominion",
     fr: {
       title: "Dominion: Seaside",
@@ -46,7 +46,7 @@ export default [
   },
   {
     slug: "nuit-info",
-    categories: ["web", "team"],
+    categories: ["web"],
     repo: "https://github.com/BloomyInDev/ndi2025",
     demo: "https://ndi2025.bastienluben.dev/",
     fr: {
@@ -68,7 +68,7 @@ export default [
   },
   {
     slug: "alumni-scrum",
-    categories: ["web", "team"],
+    categories: ["web"],
     inProgress: true,
     fr: {
       title: "Plateforme alumni",
@@ -89,27 +89,27 @@ export default [
   },
   {
     slug: "code-game-jam",
-    categories: ["game", "team"],
+    categories: ["game"],
     repo: "https://github.com/Yota02/FeteDesCleick",
     fr: {
       title: "Code Game Jam",
-      kind: "Game jam de 48 heures",
+      kind: "Game jam de 30 heures",
       summary:
-        "Une fête foraine et ses mini-jeux : un prototype créé en équipe en 48 heures, avec Godot.",
+        "Une fête foraine et ses mini-jeux : un prototype créé en équipe en 30 heures, avec Godot.",
       stack: ["Godot", "GDScript", "Git"],
-      facts: ["Janvier 2026", "48 heures", "En équipe"],
+      facts: ["Janvier 2026", "30 heures", "En équipe"],
     },
     en: {
       title: "Code Game Jam",
-      kind: "48-hour game jam",
-      summary: "A funfair and its mini-games: a prototype built as a team in 48 hours, with Godot.",
+      kind: "30-hour game jam",
+      summary: "A funfair and its mini-games: a prototype built as a team in 30 hours, with Godot.",
       stack: ["Godot", "GDScript", "Git"],
-      facts: ["January 2026", "48 hours", "Team project"],
+      facts: ["January 2026", "30 hours", "Team project"],
     },
   },
   {
     slug: "controverse-ia",
-    categories: ["web", "team"],
+    categories: ["web"],
     repo: "https://github.com/viqwen/Site-Controverse",
     fr: {
       title: "Site Controverse IA",
