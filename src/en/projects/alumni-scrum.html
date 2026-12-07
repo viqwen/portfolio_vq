@@ -5,17 +5,47 @@ layout: layouts/project.njk
 <section>
   <h2>The context</h2>
   <p>
-    A university team project to build a functional PHP website from scratch. Graduates will be able
-    to apply to join the platform; university departments will review applications and organise
-    alumni events.
+    This university project, running since the start of the semester, is to build a web application
+    entirely from scratch: no PHP framework and no starter code. Graduates apply to join the
+    platform and university departments review their applications. Later, it will also be used to
+    organise alumni events.
   </p>
 </section>
 <section>
-  <h2>The approach</h2>
+  <h2>A project run with Scrum</h2>
   <p>
-    We are designing an MVC architecture to separate data management, application logic and
-    presentation. Docker supports the development environment. Our five-person team uses two-week
-    Scrum sprints, planning poker for estimation and Trello to track work.
+    The process matters as much as the code. Our team of six works in two-week sprints: we estimate
+    tasks with planning poker, track them on Trello and measure the remaining work with burndown and
+    burnup charts. Every feature goes through a branch and a merge request.
+  </p>
+  <p>
+    The application follows an MVC architecture, which separates data, logic and presentation.
+    Docker gives the whole team the same development environment.
+  </p>
+</section>
+<section>
+  <h2>My contribution</h2>
+  <p>
+    I was Scrum Master for the first two-week sprint. I set up the burndown and burnup charts used
+    to track progress, and we estimated tasks with planning poker.
+  </p>
+  <p>
+    On the code side, I developed the list of pending applications, from the SQL query to the view,
+    then the email service. I also write PHPUnit unit tests to check my branches before submitting
+    them to the team.
+  </p>
+</section>
+<section>
+  <h2>Spotting duplicates</h2>
+  <p>
+    I am currently working on duplicate detection: the same person may apply twice or already have a
+    profile. The function compares the email address, the student number, or the combination of
+    first name, last name and date of birth, and reports why two profiles look alike.
+  </p>
+  <p>
+    Comparing the raw text was not enough: “Élodie” and “elodie” are the same person. Names are
+    therefore compared without accents, capitals or hyphens. An application also had to be prevented
+    from being flagged as its own duplicate.
   </p>
 </section>
 <section>
@@ -25,8 +55,8 @@ layout: layouts/project.njk
     opportunity to practise structured PHP development and agile teamwork.
   </p>
   <p class="note">
-    The application form is in place. Architecture design is ongoing and initial permissions have
-    been started. The complete alumni and events workflow is not yet available.
+    As of December 2026, applications, login, application review and the filterable directory have
+    been developed. Duplicate detection is in progress and events are not yet available.
   </p>
 </section>
 <section>

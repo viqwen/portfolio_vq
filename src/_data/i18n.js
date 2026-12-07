@@ -3,7 +3,7 @@ export default {
     otherLang: "en",
     locale: "fr_FR",
     description:
-      "Moi, c’est Vincent, étudiant en informatique à Montpellier. J’aime résoudre des problèmes, concevoir des applications utiles et apprendre en équipe.",
+      "Étudiant en BUT Informatique à Montpellier et joueur au centre de formation du MHSC Volley-ball. Projets, parcours, CV et contact.",
     skipLink: "Aller au contenu",
     navLabel: "Navigation principale",
     nav: [
@@ -21,10 +21,11 @@ export default {
       internship: "En recherche d’un stage de 8 à 10 semaines dès mi-juin 2027.",
       navLabel: "Plan du site",
       linksLabel: "Liens utiles",
+      email: "E-mail",
     },
     contactCta: {
       title: "Me contacter",
-      text: "Je recherche un stage de 8 à 10 semaines en développement logiciel, à partir de mi-juin 2027.",
+      text: "Je recherche un stage en informatique de 8 à 10 semaines, à partir de mi-juin 2027.",
       button: "Me contacter sur LinkedIn",
     },
     projects: {
@@ -40,7 +41,7 @@ export default {
     otherLang: "fr",
     locale: "en_GB",
     description:
-      "I’m Vincent, a computer science student in Montpellier. I enjoy solving problems, building useful applications, and learning alongside a team.",
+      "Computer science student in Montpellier, France, and player at the MHSC volleyball academy. Projects, background, CV and contact.",
     skipLink: "Skip to content",
     navLabel: "Main navigation",
     nav: [
@@ -59,10 +60,11 @@ export default {
       internship: "Looking for an 8 to 10 week internship from mid-June 2027.",
       navLabel: "Site map",
       linksLabel: "Useful links",
+      email: "Email",
     },
     contactCta: {
       title: "Get in touch",
-      text: "Looking for a software development internship of 8 to 10 weeks, starting in mid-June 2027.",
+      text: "Looking for an IT internship of 8 to 10 weeks, starting in mid-June 2027.",
       button: "Contact me on LinkedIn",
     },
     projects: {

@@ -5,19 +5,49 @@ layout: layouts/project.njk
 <section>
   <h2>Le contexte</h2>
   <p>
-    Cette SAÉ consiste à concevoir et développer, à partir de zéro, une application web PHP destinée
-    aux anciens étudiants et aux départements de l’IUT. À terme, les diplômés pourront déposer une
-    candidature ; les départements examineront les demandes et organiseront des événements
-    réunissant les alumni.
+    Cette SAÉ, menée depuis le début du semestre, consiste à créer une application web entièrement à
+    partir de zéro : ni framework PHP, ni code de départ. Elle est destinée aux anciens étudiants et
+    aux départements de l’IUT. Les diplômés déposent une candidature, que les départements
+    examinent. À terme, la plateforme servira aussi à organiser des événements réunissant les
+    alumni.
   </p>
 </section>
 <section>
-  <h2>La démarche</h2>
+  <h2>Un projet mené en Scrum</h2>
   <p>
-    Nous construisons l’application autour d’une architecture MVC pour séparer les données, les
-    traitements et l’affichage. Docker sert à l’environnement de développement. Notre équipe de cinq
-    travaille en sprints Scrum de deux semaines, avec planning poker pour estimer les tâches et
-    Trello pour suivre leur avancement.
+    Le processus compte autant que le code. Notre équipe de six avance par sprints de deux semaines
+    : nous estimons les tâches en planning poker, suivons leur avancement sur Trello et mesurons le
+    travail restant avec des burndown et burnup charts. Chaque fonctionnalité passe par une branche
+    et une merge request.
+  </p>
+  <p>
+    L’application suit une architecture MVC, qui sépare les données, les traitements et l’affichage.
+    Docker fournit le même environnement de développement à toute l’équipe.
+  </p>
+</section>
+<section>
+  <h2>Ma contribution</h2>
+  <p>
+    J’ai été Scrum Master pendant le premier sprint, soit deux semaines. J’ai mis en place les
+    graphiques de suivi, burndown et burnup, et nous avons estimé les tâches en planning poker.
+  </p>
+  <p>
+    Côté code, j’ai développé la liste des candidatures en attente, de la requête SQL à la vue, puis
+    le service d’envoi des e-mails. J’écris aussi des tests unitaires avec PHPUnit pour vérifier mes
+    branches avant de les proposer à l’équipe.
+  </p>
+</section>
+<section>
+  <h2>Repérer les doublons</h2>
+  <p>
+    Je travaille en ce moment sur la détection des doublons : une même personne peut déposer deux
+    candidatures ou avoir déjà un profil. La fonction compare l’adresse e-mail, le numéro étudiant,
+    ou l’ensemble nom, prénom et date de naissance, et indique pourquoi deux profils se ressemblent.
+  </p>
+  <p>
+    Comparer les textes tels quels ne suffisait pas : « Élodie » et « elodie » désignent la même
+    personne. Les noms sont donc comparés sans accents, sans majuscules et sans tirets. Il fallait
+    aussi éviter qu’une candidature soit signalée comme son propre doublon.
   </p>
 </section>
 <section>
@@ -28,9 +58,9 @@ layout: layouts/project.njk
     structuré et une organisation agile collective.
   </p>
   <p class="note">
-    Le formulaire de candidature est en place. L’architecture est encore en conception et une
-    première gestion des permissions a été amorcée. Le parcours complet des alumni et des événements
-    n’est pas encore disponible.
+    En décembre 2026, la candidature, la connexion, l’examen des demandes et l’annuaire filtrable
+    sont développés. La détection des doublons est en cours et les événements ne sont pas encore
+    disponibles.
   </p>
 </section>
 <section>

@@ -10,17 +10,17 @@ export default [
       title: "Musée Temporel",
       kind: "Nuit de l’Info 2026",
       summary:
-        "Un musée virtuel et son jeu d’évasion, réalisés en une nuit par une équipe de neuf, avec l’aide de l’IA.",
+        "Un musée virtuel et son jeu d’évasion, réalisés en une nuit par une équipe de huit, avec l’aide de l’IA.",
       stack: ["Travail en équipe", "Git", "IA générative", "JavaScript"],
-      facts: ["3 et 4 décembre 2026", "9 personnes", "Moins de 20 heures"],
+      facts: ["3 et 4 décembre 2026", "8 personnes", "Moins de 20 heures"],
     },
     en: {
       title: "Musée Temporel",
-      kind: "Nuit de l’Info 2026",
+      kind: "Nuit de l’Info 2026 (hackathon)",
       summary:
-        "A virtual museum with its own escape game, planned, built and put online overnight by a team of nine, with the help of AI.",
+        "A virtual museum with its own escape game, planned, built and put online overnight by a team of eight, with the help of AI.",
       stack: ["Teamwork", "Git", "Generative AI", "JavaScript"],
-      facts: ["3 and 4 December 2026", "9 people", "Under 20 hours"],
+      facts: ["3 and 4 December 2026", "8 people", "Under 20 hours"],
     },
   },
   {
@@ -33,7 +33,7 @@ export default [
       summary:
         "Un moteur de jeu en programmation objet, réalisé en binôme : 42 cartes, chacune avec ses propres règles.",
       stack: ["Java", "JUnit", "Maven", "GitLab"],
-      facts: ["Projet universitaire", "En binôme"],
+      facts: ["2026", "Projet universitaire", "En binôme"],
     },
     en: {
       title: "Dominion: Seaside",
@@ -41,7 +41,7 @@ export default [
       summary:
         "An object-oriented game engine built in a pair: 42 cards, each with its own set of rules.",
       stack: ["Java", "JUnit", "Maven", "GitLab"],
-      facts: ["University project", "Pair project"],
+      facts: ["2026", "University project", "Pair project"],
     },
   },
   {
@@ -50,16 +50,16 @@ export default [
     repo: "https://github.com/BloomyInDev/ndi2025",
     demo: "https://ndi2025.bastienluben.dev/",
     fr: {
-      title: "Nuit de l’Info 2025",
-      kind: "Hackathon nocturne",
+      title: "Numérique responsable",
+      kind: "Nuit de l’Info 2025",
       summary:
         "Troisième place sur 110 équipes au défi de 42 Lyon, et une plateforme pour un numérique responsable.",
       stack: ["TypeScript", "Vite", "Git", "Rube Goldberg"],
       facts: ["Décembre 2025", "En équipe"],
     },
     en: {
-      title: "Nuit de l’Info 2025",
-      kind: "National overnight hackathon",
+      title: "Responsible Technology",
+      kind: "Nuit de l’Info 2025 (hackathon)",
       summary:
         "Third place out of 110 teams in the 42 Lyon challenge, and a web platform for responsible digital technology.",
       stack: ["TypeScript", "Vite", "Git", "Rube Goldberg"],
@@ -74,17 +74,16 @@ export default [
       title: "Plateforme alumni",
       kind: "Application web",
       summary:
-        "Cinq étudiants, une application PHP et des sprints de deux semaines pour rapprocher diplômés et départements.",
-      stack: ["PHP", "MVC", "Docker", "Scrum"],
-      facts: ["Depuis l’automne 2026", "5 personnes"],
+        "Une application web créée à partir de zéro par une équipe de six, en sprints Scrum de deux semaines.",
+      stack: ["PHP", "PostgreSQL", "PHPUnit", "Docker", "Scrum"],
+      facts: ["Depuis l’automne 2026", "6 personnes"],
     },
     en: {
       title: "Alumni platform",
       kind: "Web application",
-      summary:
-        "A team of five. A PHP application. Two-week sprints to connect graduates and university departments.",
-      stack: ["PHP", "MVC", "Docker", "Scrum"],
-      facts: ["Since autumn 2026", "5 people"],
+      summary: "A web application built from scratch by a team of six, in two-week Scrum sprints.",
+      stack: ["PHP", "PostgreSQL", "PHPUnit", "Docker", "Scrum"],
+      facts: ["Since autumn 2026", "6 people"],
     },
   },
   {
@@ -114,16 +113,16 @@ export default [
     fr: {
       title: "Site Controverse IA",
       kind: "Site éditorial",
-      summary: "Un site éditorial accessible sur l’IA générative, conçu en HTML et CSS pur.",
-      stack: ["HTML", "CSS", "Accessibilité"],
+      summary:
+        "Une recherche documentaire sur l’IA générative, puis un site en HTML et CSS pour la présenter.",
+      stack: ["Recherche documentaire", "HTML", "CSS"],
       facts: ["Projet universitaire (SAÉ 1.06)", "4 personnes"],
     },
     en: {
       title: "AI controversy website",
       kind: "Editorial website",
-      summary:
-        "An accessible editorial website exploring generative AI, built with HTML and pure CSS.",
-      stack: ["HTML", "CSS", "Accessibility"],
+      summary: "Research into generative AI, followed by a website in HTML and CSS to present it.",
+      stack: ["Research", "HTML", "CSS"],
       facts: ["University project", "4 people"],
     },
   },

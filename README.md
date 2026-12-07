@@ -30,7 +30,7 @@ Lancer `npm run check` avant chaque commit. Le même contrôle s’exécute sur 
 ```text
 src/
   _data/
-    site.js              Nom, adresse du site, liens LinkedIn/GitHub, CV facultatifs
+    site.js              Nom, adresses du site et e-mail, liens LinkedIn/GitHub, affichage des CV
     i18n.js              Libellés d’interface FR/EN (menu, pied de page, boutons…)
     projects.js          Les projets principaux, en FR et EN
     eleventyComputed.js  Chemins relatifs, page courante, projet affiché
@@ -62,12 +62,12 @@ l’adresse complète du site.
 
 Projets principaux, dans l’ordre d’affichage :
 
-1. `musee-temporel` : Nuit de l’Info 2026, musée virtuel réalisé par une équipe de neuf en moins de 20 h.
+1. `musee-temporel` : Nuit de l’Info 2026, musée virtuel réalisé par une équipe de huit en moins de 20 h.
 2. `dominion` : jeu de cartes en Java, projet en binôme à partir d’un squelette fourni.
-3. `nuit-info` : Nuit de l’Info 2025, troisième place sur 110 équipes au défi de 42 Lyon.
-4. `alumni-scrum` : SAÉ alumni PHP, MVC, Docker et Scrum ; projet en cours.
+3. `nuit-info` : « Numérique responsable », Nuit de l’Info 2025, troisième place sur 110 équipes au défi de 42 Lyon.
+4. `alumni-scrum` : SAÉ alumni créée à partir de zéro, PHP, MVC, Docker et Scrum ; projet en cours.
 5. `code-game-jam` : prototype Godot/GDScript en 30 h, janvier 2026.
-6. `controverse-ia` : SAÉ 1.06, intégration HTML/CSS et accessibilité.
+6. `controverse-ia` : SAÉ 1.06, recherche documentaire puis site en HTML/CSS.
 
 Deux champs facultatifs, à remplir avec une adresse complète, ajoutent des liens en tête de la page
 projet : `repo` (code source public) et `demo` (site en ligne). Le site du Musée Temporel et celui de
@@ -77,7 +77,7 @@ et retirer `demo` sinon.
 Blackjack figure dans « Autre projet » sur la page Réalisations. Le BIP à Tallinn est dans le parcours.
 
 Les pages ne contiennent aucun emplacement vide. Il reste à documenter, quand la matière existe : les
-difficultés réellement résolues, la contribution personnelle au projet alumni et une capture de la Code
+difficultés réellement résolues sur les autres projets et une capture de la Code
 Game Jam en cours de partie.
 
 ### Ajouter les preuves commentées
@@ -129,19 +129,20 @@ description.
 
 Si le site change d’adresse, modifier `url` dans `src/_data/site.js`, avec la barre oblique finale.
 
-### Ajouter les CV
+### Mettre à jour les CV
 
-Les CV sont retirés du site en attendant leur mise à jour.
+Les deux PDF publiés sont `assets/cv/cv-vincent-quintin-fr.pdf` et
+`assets/cv/cv-vincent-quintin-en.pdf`. Leurs sources (`cv-fr.html`, `cv-en.html` et `cv.css`) restent hors de
+Git, dans `Ressources Portfolio VQ/CV/`.
 
-1. Réexporter les CV sans numéro de téléphone ni adresse e-mail, avec des dates de stage et de fin
-   de BUT identiques à celles du site.
-2. Déposer les PDF sous `assets/cv/cv-vincent-quintin-fr.pdf` et
-   `assets/cv/cv-vincent-quintin-en.pdf`.
-3. Dans `src/_data/site.js`, renseigner `showCv: true`.
+1. Modifier les deux langues, avec les mêmes dates et le même type de stage que sur le site.
+2. Ouvrir chaque fichier HTML dans Chromium et l’imprimer en PDF : format A4, sans marges ni en-têtes. Le CV
+   doit tenir sur une page.
+3. Remplacer les PDF de `assets/cv/` en gardant les mêmes noms.
 
-Les liens de téléchargement (accueil, contact, pied de page) et la section CV de la page Parcours
-réapparaissent alors. Un PDF publié reste dans l’historique Git même après son remplacement :
-vérifier son contenu avant de le commiter.
+Ne mettre ni numéro de téléphone ni autre adresse que celle du site. Un PDF publié reste dans l’historique
+Git même après son remplacement : vérifier son contenu avant de le commiter. Pour retirer les CV du site,
+renseigner `showCv: false` dans `src/_data/site.js`.
 
 ## Design
 
@@ -173,12 +174,13 @@ Le dossier `_site/` est généré : il n’est pas versionné.
   publiés, les deux PDF.
 - Parcourir au clavier avec Tab, Entrée et Échap ; tester le lien d’évitement.
 - Tester sur mobile à partir de 320 px et sur ordinateur.
-- Confirmer les dates et ajouter les CV à jour.
+- Confirmer que les dates des CV et du site sont identiques.
 
 ## Contact public
 
-Le site utilise LinkedIn comme canal de contact. Aucune adresse e-mail ni lien de messagerie n’est
-inclus dans les pages ou les scripts ; les CV publiés doivent respecter la même règle.
+La page Contact et le pied de page affichent l’adresse e-mail dédiée (`email` dans `src/_data/site.js`) et
+LinkedIn. Aucun numéro de téléphone ni aucune autre adresse ne doit figurer sur le site ou dans les CV
+publiés.
 
 ## Documents privés
 
