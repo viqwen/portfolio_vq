@@ -742,7 +742,7 @@
 
   .project-evidence figcaption,
   .timeline-photo figcaption {
-    margin-top: 0.5rem;
+    margin-top: 1rem;
     font-size: var(--text-small);
     color: var(--muted);
   }
@@ -782,7 +782,7 @@
   }
 
   .project-section {
-    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+    padding-block: clamp(3rem, 7vw, 5.5rem);
   }
 
   .project-section.split-section {
@@ -800,7 +800,7 @@
 
   .project-section > .prose h2,
   .two-stages h2 {
-    margin: 0 0 1rem;
+    margin: 0 0 1.5rem;
   }
 
   .section-intro {
@@ -810,7 +810,7 @@
     color: var(--muted);
   }
 
-  /* Openings: the title sits on the picture, beside it, or alone in the centre. */
+  /* Openings: the title sits below the picture, beside it, or alone in the centre. */
   .top-full {
     display: flex;
     flex-direction: column;
@@ -822,15 +822,15 @@
   }
 
   .top-full .page-heading {
-    padding-block: 2rem;
+    padding-block: 2.5rem clamp(2rem, 5vw, 3rem);
   }
 
   .top-side {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-    gap: 0 3rem;
+    gap: 1rem clamp(3rem, 6vw, 5rem);
     align-items: center;
-    padding-bottom: 2.5rem;
+    padding-block: 2rem 3.5rem;
   }
 
   .top-side .page-heading h1 {
@@ -856,22 +856,9 @@
   @media (width > 56rem) {
     .top-full .cover img {
       width: 100%;
-      aspect-ratio: 2.2;
+      aspect-ratio: 2.9;
       object-fit: cover;
       object-position: 50% 60%;
-    }
-
-    .top-full .cover figcaption {
-      width: min(16rem, 34% - 4rem);
-      margin-left: auto;
-    }
-
-    .top-full .page-heading {
-      position: relative;
-      width: min(44rem, 66%);
-      margin: -10rem 0 2.5rem 2.5rem;
-      padding: 2rem 2.5rem;
-      background: var(--paper);
     }
   }
 
@@ -889,8 +876,8 @@
   .staggered {
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    gap: 2rem 2.5rem;
-    margin-top: 3rem;
+    gap: 3rem clamp(2.5rem, 5vw, 4rem);
+    margin-top: clamp(3rem, 7vw, 5rem);
   }
 
   .staggered figure + figure {
@@ -900,12 +887,12 @@
   .pillars {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2rem 2.5rem;
-    margin-top: 2rem;
+    gap: 2.5rem 3rem;
+    margin-top: 3rem;
   }
 
   .pillars h3 {
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
   }
 
   .press {
@@ -930,9 +917,9 @@
   .step {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem 3rem;
+    gap: 2.5rem clamp(3rem, 7vw, 6rem);
     align-items: center;
-    margin-top: 3rem;
+    margin-top: clamp(4rem, 9vw, 7rem);
   }
 
   .step:nth-child(even) .project-evidence {
@@ -945,11 +932,11 @@
   }
 
   .step h3 {
-    margin-block: 0.25rem 0.75rem;
+    margin-block: 0.5rem 1.25rem;
   }
 
-  .step p + p:not(.project-links) {
-    margin-top: 0.75rem;
+  .step p + p {
+    margin-top: 1.25rem;
   }
 
   /* Dominion */
@@ -958,7 +945,7 @@
     grid-template-columns: repeat(3, minmax(0, 14rem));
     gap: 2rem;
     justify-content: center;
-    margin-top: 3rem;
+    margin-top: 4.5rem;
   }
 
   .rule-cards li {
@@ -1053,7 +1040,7 @@
   .role-section {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem 4rem;
+    gap: 3rem clamp(3rem, 7vw, 6rem);
     align-items: center;
   }
 
@@ -1090,7 +1077,7 @@
   .two-stages {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 3rem 4rem;
+    gap: 5rem clamp(3rem, 7vw, 6rem);
   }
 
   .two-stages section + section {
@@ -1102,7 +1089,7 @@
   }
 
   .two-stages figure {
-    margin-top: 2rem;
+    margin-top: 3rem;
   }
 
   @media (width <= 56rem) {

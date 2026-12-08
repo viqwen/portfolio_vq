@@ -82,7 +82,7 @@ difficultés réellement résolues sur les autres projets.
 L’en-tête et le lien vers le projet suivant viennent du gabarit. Le reste est propre à chaque page, avec sa
 mise en page dans `style.css`. Deux réglages en tête de fichier changent l’ouverture :
 
-- `top` : `full` (grande image derrière le titre), `side` (image à côté du titre) ou `center` (titre centré).
+- `top` : `full` (grande image au-dessus du titre), `side` (image à côté du titre) ou `center` (titre centré).
 - `cover` : l’image d’ouverture (`src`, `width`, `height`, `alt`, `caption`), pour `full` et `side`.
 
 La teinte du fond se règle avec `--tint`, au début de `style.css`, pour chaque `data-project`.
